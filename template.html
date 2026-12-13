@@ -258,6 +258,9 @@
   input[type=date]:focus, input[type=number]:focus, input[type=text]:focus, textarea:focus{outline:2px solid var(--clay-line); outline-offset:1px}
 
   .care{margin-top:12px; border:1px solid var(--line); background:var(--paper); border-radius:16px; overflow:hidden}
+  .care.optcare{background:var(--clay-soft); border-color:var(--clay-line)}
+  .care.optcare .care-body li:before{color:var(--clay)}
+  .care.optcare summary:after{color:var(--clay)}
   .care summary{list-style:none; cursor:pointer; padding:12px 13px; font-size:12.5px; font-weight:800; display:flex; align-items:center; gap:6px}
   .care summary::-webkit-details-marker{display:none}
   .care summary:after{content:"＋"; margin-left:auto; color:var(--ink3); font-weight:700}
@@ -453,6 +456,18 @@
       <p class="vs-note">질병관리청 예방접종도우미 표준예방접종일정표(2025~2026) 기준이에요. 아이의 접종력·건강 상태에 따라 달라질 수 있으니 예진 때 소아과와 확인해 주세요.</p>
     </div>
 %%VGROUPS%%
+    <details class="care optcare">
+      <summary>국가지원이 아닌 선택접종 보기</summary>
+      <div class="care-body">
+        <ul>
+          <li><b>BCG 경피용</b> — 피내용은 무료, 경피용은 전액 자부담이에요.</li>
+          <li><b>일본뇌염 생백신 이모젭</b> — 이모젭은 자부담이에요(다른 생백신은 지원).</li>
+          <li><b>HPV 9가</b> — 국가지원은 2가·4가 백신이에요.</li>
+          <li><b>RSV 예방항체 베이포투스</b> — 백신이 아닌 예방항체로, 국가예방접종에 포함되지 않아 전액 자부담이에요(2025년 10월 기준).</li>
+        </ul>
+        <p>선택접종은 아이 상황과 병원에 따라 달라요. 접종 전에 소아과와 상의하세요.</p>
+      </div>
+    </details>
     <details class="care">
       <summary>접종 전후 주의사항 보기</summary>
       <div class="care-body">
