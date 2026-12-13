@@ -1,0 +1,19 @@
+{
+  "name": "투아이 아기 발달 체크리스트",
+  "short_name": "아기발달체크",
+  "description": "CDC 2022 발달 마일스톤 159개, 영유아 건강검진 1~7차, 국가예방접종 체크, 키·몸무게 성장기록을 한 장에 담은 무료 육아수첩. 기록은 내 폰 브라우저에만 저장돼요.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF9F1",
+  "theme_color": "#FBF9F1",
+  "categories": ["parenting", "health", "lifestyle", "education"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

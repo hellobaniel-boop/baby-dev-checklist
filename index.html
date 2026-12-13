@@ -1,0 +1,2499 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>투아이 아기 발달 체크리스트 · @twoai_mom</title>
+<meta name="description" content="CDC 2022 발달 마일스톤 159개, 영유아 건강검진 1~7차, 국가예방접종 체크, 키·몸무게 성장기록까지 한 장에 담은 무료 육아수첩. 입력한 내용은 내 폰 브라우저에만 저장돼요.">
+<meta name="theme-color" content="#FBF9F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14150F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="아기발달체크">
+<meta name="application-name" content="아기발달체크">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<meta property="og:title" content="투아이 아기 발달 체크리스트 · @twoai_mom">
+<meta property="og:description" content="발달·검진·예방접종·성장기록을 한 장에. 무료로 쓰고, 기록은 내 폰에만 저장돼요.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#FBF9F1; --paper:#FFFDF6; --card:#FFFFFF; --soft:#F3F0E4; --soft2:#EAE6D6;
+    --ink:#2C312A; --ink2:#5E6559; --ink3:#8E9587;
+    --line:#E5E0CF; --line2:#D5CFBA;
+    --sage:#6F8A63; --sage-2:#839C76; --sage-soft:#E9EFE1; --sage-line:#C4D3B6;
+    --clay:#B9825A; --clay-soft:#F7EBE1; --clay-line:#E4C8B4;
+    --blue:#52798C; --blue-2:#6B93A6; --blue-soft:#E7EFF3; --blue-line:#BCD3DE;
+    --gold:#C9A227; --gold-soft:#F8F0D2;
+    --shadow:0 2px 10px rgba(86,80,50,.07);
+    --fd:'Hahmlet','Nanum Myeongjo',Georgia,serif;
+    --fb:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Segoe UI',sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14150F; --paper:#1D1F18; --card:#212419; --soft:#282B20; --soft2:#33362A;
+      --ink:#F0EEE0; --ink2:#C0C4B4; --ink3:#8A9080;
+      --line:#343629; --line2:#4A4C3B;
+      --sage:#AAC29B; --sage-2:#93AE83; --sage-soft:#252E1E; --sage-line:#465540;
+      --clay:#D6A17C; --clay-soft:#33261E; --clay-line:#5A4231;
+      --blue:#9CC1D1; --blue-2:#83A9BA; --blue-soft:#1E2A30; --blue-line:#3C5663;
+      --gold:#DCC05A; --gold-soft:#342E17;
+      --shadow:0 3px 14px rgba(0,0,0,.34);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  [hidden]{display:none !important}
+  body{
+    font-family:var(--fb); color:var(--ink); font-size:15px; line-height:1.55;
+    background:
+      radial-gradient(90% 40% at 0% 0%, var(--sage-soft) 0%, transparent 55%),
+      var(--bg);
+    -webkit-text-size-adjust:100%;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  button,input,textarea,select{font-family:inherit; font-size:inherit; color:inherit}
+  button{border:0;background:none;padding:0;cursor:pointer}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:740px; margin:0 auto; padding:calc(14px + env(safe-area-inset-top)) 14px calc(34px + env(safe-area-inset-bottom))}
+
+  /* ── cover ── */
+  .cover{position:relative; background:var(--paper); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); padding:22px 16px 14px; overflow:hidden}
+  .cover:before{
+    content:""; position:absolute; left:0; right:0; top:7px; height:9px;
+    background-image:radial-gradient(circle at 5px 5px, var(--line2) 2.4px, transparent 2.8px);
+    background-size:17px 9px; background-repeat:repeat-x; opacity:.75;
+  }
+  .brandline{display:flex; align-items:center; gap:6px; margin:0 0 6px; font-size:10.5px; letter-spacing:.02em}
+  .brandline a{display:inline-flex; align-items:center; gap:5px; color:var(--sage); font-weight:800}
+  .brandline a span{color:var(--ink3); font-weight:700; letter-spacing:0}
+  .brandline .dot{width:3px;height:3px;border-radius:50%;background:var(--line2)}
+  .covertop{display:flex; align-items:flex-start; gap:10px}
+  .covertop .ctext{flex:1 1 auto; min-width:0}
+  h1{font-family:var(--fd); font-weight:600; font-size:22px; line-height:1.28; margin:0; letter-spacing:-.01em}
+  .sub{margin:6px 0 0; font-size:11px; color:var(--ink3); line-height:1.5}
+  .share-btn{
+    flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; height:31px; padding:0 10px;
+    border:1px solid var(--line2); background:var(--card); color:var(--ink2);
+    border-radius:999px; font-size:11px; font-weight:800; white-space:nowrap;
+  }
+  .share-btn:active{transform:scale(.96)}
+  .child-line{margin-top:11px; display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:11.5px; color:var(--ink2);
+    border-top:1px dashed var(--line2); padding-top:9px}
+  .child-line b{color:var(--sage); font-weight:800}
+  .child-line .nowbtn{margin-left:auto; font-size:10px; font-weight:800; color:var(--sage); border:1px solid var(--sage-line); background:var(--sage-soft); border-radius:999px; padding:3px 8px}
+  .privacy{margin:9px 0 0; font-size:9.8px; color:var(--ink3); line-height:1.5; letter-spacing:-.01em}
+
+  /* birth box */
+  .birth{margin-top:10px; border:1px solid var(--line); background:var(--soft); border-radius:14px; overflow:hidden}
+  .birth summary{list-style:none; display:flex; align-items:center; gap:7px; padding:10px 12px; cursor:pointer; font-size:12px; font-weight:800}
+  .birth summary::-webkit-details-marker{display:none}
+  .birth summary .bemoji{font-size:13px}
+  .birth summary .bstate{margin-left:auto; font-size:10.5px; font-weight:700; color:var(--ink3); max-width:56%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .birth summary .bstate.set{color:var(--sage)}
+  .birth[open] summary{border-bottom:1px solid var(--line)}
+  .bbody{padding:11px 12px 12px; background:var(--paper)}
+  .bguide{margin:0 0 9px; font-size:11px; color:var(--ink2); line-height:1.55}
+  .brow{display:flex; align-items:flex-end; gap:6px; flex-wrap:wrap}
+  .brow .field{flex:1 1 150px}
+  .brow .btn-main{flex:0 0 auto; padding:9px 14px; border-radius:11px; font-size:12px}
+  .brow .btn-ghost{flex:0 0 auto; padding:9px 11px; border-radius:11px; font-size:11.5px}
+  .bnote{margin:8px 0 0; font-size:10px; color:var(--ink3); line-height:1.5}
+
+  /* ── sticky bar ── */
+  .topbar{position:sticky; top:0; z-index:40; margin:10px -14px 0; padding:8px 14px 6px; background:var(--bg); box-shadow:0 -12px 0 0 var(--bg), 0 1px 0 0 var(--line)}
+  .modes{display:flex; gap:4px; background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:4px}
+  .mode-tab{flex:1 1 0; min-width:0; padding:8px 2px; border-radius:10px; font-size:12px; font-weight:800; color:var(--ink2); letter-spacing:-.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; transition:background .15s,color .15s}
+  .mode-tab.on[data-mode="dev"]{background:var(--sage); color:#fff}
+  .mode-tab.on[data-mode="vax"]{background:var(--blue); color:#fff}
+  .mode-tab.on[data-mode="growth"]{background:var(--clay); color:#fff}
+  @media (prefers-color-scheme: dark){
+    .mode-tab.on[data-mode="dev"],.mode-tab.on[data-mode="vax"]{color:#12180E}
+    .mode-tab.on[data-mode="growth"]{color:#231710}
+  }
+  .stagebar{padding:7px 0 3px}
+  .stages{display:flex; gap:6px; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; padding-bottom:2px}
+  .stages::-webkit-scrollbar{display:none}
+  .stage-tab{
+    flex:0 0 auto; display:flex; flex-direction:column; align-items:center; gap:0; min-width:62px;
+    padding:6px 9px; border-radius:11px; border:1px solid var(--line); background:var(--card); color:var(--ink2);
+  }
+  .stage-tab .sl{font-size:12px; font-weight:800; white-space:nowrap}
+  .stage-tab .sc{font-size:9.5px; color:var(--ink3); font-weight:700}
+  .stage-tab.on{background:var(--sage); border-color:var(--sage); color:#fff}
+  .stage-tab.on .sc{color:rgba(255,255,255,.82)}
+  @media (prefers-color-scheme: dark){ .stage-tab.on{color:#12180E} .stage-tab.on .sc{color:rgba(18,24,14,.7)} }
+
+  /* ── dev panel ── */
+  .view{padding-top:12px}
+  .panel{padding-top:2px; animation:fade .18s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .stage-head{display:flex; align-items:center; gap:12px; margin:2px 2px 10px}
+  .stage-title{display:flex; flex-direction:column}
+  .age{font-family:var(--fd); font-size:21px; font-weight:600}
+  .age-sub{font-size:10.5px; color:var(--ink3)}
+  .stage-prog{flex:1 1 auto; min-width:0}
+  .bar{height:8px; background:var(--soft2); border-radius:99px; overflow:hidden}
+  .bar i{display:block; height:100%; width:0%; border-radius:99px; background:linear-gradient(90deg,var(--sage-2),var(--sage)); transition:width .28s ease}
+  .bar.blue i{background:linear-gradient(90deg,var(--blue-2),var(--blue))}
+  .ptext{margin:4px 0 0; font-size:10.5px; color:var(--ink3); text-align:right}
+  .ptext b{color:var(--sage); font-size:12px}
+  .ptext.blue b{color:var(--blue)}
+
+  .vaxbox{background:var(--blue-soft); border:1px solid var(--blue-line); border-radius:16px; padding:11px 12px; margin-bottom:10px}
+  .vb-head{display:flex; align-items:center; gap:6px; flex-wrap:wrap; width:100%; text-align:left}
+  .vb-title{font-size:12px; font-weight:800; color:var(--ink)}
+  .vb-count{font-size:10px; font-weight:800; color:var(--blue); background:var(--paper); border:1px solid var(--blue-line); border-radius:999px; padding:2px 7px}
+  .vb-arrow{margin-left:auto; font-size:10px; font-weight:800; color:var(--blue)}
+  .vb-chips{display:flex; gap:5px; flex-wrap:wrap; margin-top:8px}
+  .vchip{font-size:10.5px; font-weight:700; color:var(--blue); background:var(--paper); border:1px solid var(--blue-line); border-radius:999px; padding:4px 8px; line-height:1.2}
+  .vchip.done{background:var(--blue); border-color:var(--blue); color:#fff}
+  @media (prefers-color-scheme: dark){ .vchip.done{color:#12180E} }
+  .vchip.done:before{content:"✓ "; font-weight:900}
+  .vb-note{margin:8px 0 0; font-size:10.5px; color:var(--ink2); line-height:1.55}
+
+  .guide{background:var(--sage-soft); border:1px solid var(--sage-line); border-radius:16px; padding:12px 13px}
+  .guide-top{display:flex; align-items:center; gap:7px; flex-wrap:wrap}
+  .gtag{background:var(--sage); color:#fff; font-size:10.5px; font-weight:800; border-radius:7px; padding:3px 8px}
+  @media (prefers-color-scheme: dark){ .gtag{color:#12180E} }
+  .gperiod{font-size:11px; color:var(--sage); font-weight:700}
+  .gitems{margin:7px 0 0; font-size:11px; color:var(--ink2)}
+  .gpoint{margin:6px 0 0; font-size:11.5px; color:var(--ink2); line-height:1.6}
+  .glink{display:inline-block; margin-top:8px; font-size:10.5px; font-weight:700; color:var(--sage); border-bottom:1px solid var(--sage-line); padding-bottom:1px}
+
+  .domsum{display:flex; gap:5px; flex-wrap:wrap; margin:11px 0 2px}
+  .dsum{font-size:10.5px; font-weight:700; color:var(--ink3); background:var(--soft); border:1px solid var(--line); border-radius:99px; padding:4px 9px}
+  .dsum b{color:var(--ink2)}
+
+  .domain{background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); margin-top:10px; overflow:hidden}
+  .domain h3{display:flex; align-items:center; gap:7px; margin:0; padding:11px 13px 9px; font-size:13.5px; font-weight:800; letter-spacing:-.01em; border-bottom:1px solid var(--line)}
+  .domain h3 .dem{font-size:14px}
+  .domain h3 .dc{margin-left:auto; font-size:10.5px; color:var(--ink3); font-weight:700; background:var(--soft); border-radius:99px; padding:2px 8px}
+  .mslist{padding:2px 6px 6px}
+  .ms{display:flex; align-items:flex-start; gap:10px; width:100%; text-align:left; padding:9px 7px; border-bottom:1px dashed var(--line); border-radius:10px}
+  .ms:last-child{border-bottom:0}
+  .stamp{flex:0 0 auto; width:22px; height:22px; border-radius:50%; border:1.6px solid var(--line2); background:transparent; margin-top:1px; position:relative; transition:.16s}
+  .stamp:after{content:""; position:absolute; left:5px; top:5px; width:9px; height:5px; border-left:2px solid transparent; border-bottom:2px solid transparent; transform:rotate(-45deg)}
+  .txt{font-size:12.8px; color:var(--ink2); line-height:1.5}
+  .ms[aria-pressed="true"] .stamp{background:var(--sage); border-color:var(--sage); transform:rotate(-6deg)}
+  .ms[aria-pressed="true"] .stamp:after{border-color:#fff}
+  @media (prefers-color-scheme: dark){ .ms[aria-pressed="true"] .stamp:after{border-color:#12180E} }
+  .ms[aria-pressed="true"] .txt{color:var(--ink); font-weight:600}
+
+  .notice{background:var(--gold-soft); border:1px solid var(--line); border-radius:16px; padding:12px 13px; margin-top:12px}
+  .notice h4{margin:0 0 6px; font-size:12.5px; font-weight:800}
+  .notice ul{margin:0; padding-left:2px; list-style:none}
+  .notice li{font-size:11.8px; color:var(--ink2); line-height:1.65; padding-left:12px; position:relative}
+  .notice li:before{content:"·"; position:absolute; left:2px; color:var(--sage); font-weight:800}
+  .notice.warn{background:var(--clay-soft); border-color:var(--clay-line)}
+  .notice.warn li:before{color:var(--clay)}
+  .warn-sub{margin:8px 0 0; font-size:10.8px; color:var(--clay); line-height:1.55}
+
+  .memo{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 13px; margin-top:12px; box-shadow:var(--shadow)}
+  .memo label{display:flex; align-items:baseline; gap:6px; font-size:12.5px; font-weight:800}
+  .memo-sub{font-size:10px; color:var(--ink3); font-weight:600}
+  .memo textarea{width:100%; min-height:76px; margin-top:7px; border:1px solid var(--line2); background:var(--soft); border-radius:12px; padding:10px 11px; font-size:13px; line-height:1.6; resize:vertical}
+  .memo textarea:focus{outline:2px solid var(--sage-line); outline-offset:1px}
+  .memo-state{margin:5px 0 0; font-size:10px; color:var(--ink3); text-align:right}
+
+  .stage-actions{display:flex; gap:8px; margin-top:12px}
+  .btn-main{flex:1 1 auto; background:var(--sage); color:#fff; border-radius:14px; padding:12px; font-weight:800; font-size:13px}
+  .btn-main.blue{background:var(--blue)}
+  .btn-main.clay{background:var(--clay)}
+  @media (prefers-color-scheme: dark){ .btn-main{color:#12180E} .btn-main.clay{color:#231710} }
+  .btn-ghost{border:1px solid var(--line2); background:var(--card); color:var(--ink2); border-radius:14px; padding:12px 13px; font-size:12px; font-weight:700}
+  .btn-ghost:active,.btn-main:active{transform:scale(.985)}
+
+  /* ── vaccine view ── */
+  .vaxsum{background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:14px 14px 12px}
+  .vs-top{display:flex; align-items:flex-end; gap:8px; flex-wrap:wrap}
+  .vs-num{font-family:var(--fd); font-size:27px; font-weight:600; line-height:1; color:var(--blue)}
+  .vs-num small{font-size:13px; color:var(--ink3); font-weight:600}
+  .vs-label{font-size:11px; color:var(--ink2); font-weight:700; margin-left:auto; text-align:right; line-height:1.4}
+  .vaxsum .bar{margin-top:10px; height:9px}
+  .vs-legend{display:flex; gap:6px; flex-wrap:wrap; margin-top:10px}
+  .vs-foot{display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-top:10px}
+  .vs-foot .btn-ghost{padding:8px 11px; border-radius:11px; font-size:11px}
+  .vs-note{margin:9px 0 0; font-size:10px; color:var(--ink3); line-height:1.55}
+
+  .vgroup{margin-top:12px; background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); overflow:hidden; scroll-margin-top:118px}
+  .vgroup.flash{animation:flash 1.6s ease}
+  .vgroup .vg-head{display:flex; align-items:center; gap:7px; flex-wrap:wrap; padding:11px 13px 8px; border-bottom:1px solid var(--line)}
+  .vg-head h3{margin:0; font-family:var(--fd); font-size:15.5px; font-weight:600}
+  .vg-when{font-size:10.5px; color:var(--ink3); font-weight:700}
+  .vg-count{margin-left:auto; font-size:10px; font-weight:800; color:var(--blue); background:var(--blue-soft); border:1px solid var(--blue-line); border-radius:999px; padding:2px 8px}
+  .vg-now{font-size:9.5px; font-weight:800; color:#fff; background:var(--blue); border-radius:999px; padding:2px 7px}
+  @media (prefers-color-scheme: dark){ .vg-now{color:#12180E} }
+  .vg-note{margin:0; padding:8px 13px 0; font-size:10.8px; color:var(--ink2); line-height:1.55}
+  .vgroup.future{border-style:dashed; box-shadow:none; background:var(--paper)}
+  .vgroup.future .vitem{opacity:.9}
+  .vlist{padding:2px 8px 6px}
+  .vitem{display:grid; grid-template-columns:26px 1fr; gap:9px; padding:10px 4px; border-bottom:1px dashed var(--line)}
+  .vitem:last-child{border-bottom:0}
+  .vitem.flash{animation:flash 1.6s ease}
+  @keyframes flash{0%,100%{background:transparent}15%,60%{background:var(--gold-soft)}}
+  .vcheck{width:26px; height:26px; border-radius:9px; border:1.6px solid var(--line2); background:transparent; position:relative; margin-top:1px; transition:.15s}
+  .vcheck:after{content:""; position:absolute; left:7px; top:6px; width:10px; height:6px; border-left:2px solid transparent; border-bottom:2px solid transparent; transform:rotate(-45deg)}
+  .vcheck[aria-pressed="true"]{background:var(--blue); border-color:var(--blue)}
+  .vcheck[aria-pressed="true"]:after{border-color:#fff}
+  @media (prefers-color-scheme: dark){ .vcheck[aria-pressed="true"]:after{border-color:#12180E} }
+  .vbody{min-width:0}
+  .vname{font-size:13px; font-weight:800; color:var(--ink); line-height:1.45}
+  .vitem[data-done="1"] .vname{color:var(--blue)}
+  .vsub{font-size:10.8px; color:var(--ink3); line-height:1.5; margin-top:1px}
+  .vseason{display:inline-block; margin-top:4px; font-size:9.5px; font-weight:700; color:var(--clay); background:var(--clay-soft); border:1px solid var(--clay-line); border-radius:999px; padding:2px 6px}
+  .vmeta{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:5px}
+  .vtag{font-size:9.5px; font-weight:800; border-radius:999px; padding:2px 7px; border:1px solid; line-height:1.3}
+  .vtag.free{color:var(--sage); background:var(--sage-soft); border-color:var(--sage-line)}
+  .vtag.opt{color:var(--clay); background:var(--clay-soft); border-color:var(--clay-line)}
+  .vdate{display:inline-flex; align-items:center; gap:5px; font-size:10px; color:var(--ink3); font-weight:700}
+  .vdate input{width:116px; padding:5px 7px; font-size:11px; border:1px solid var(--line2); background:var(--soft); border-radius:9px; color:var(--ink)}
+  .vdate input:focus{outline:2px solid var(--blue-line); outline-offset:1px}
+  input[type=date]:focus, input[type=number]:focus, input[type=text]:focus, textarea:focus{outline:2px solid var(--clay-line); outline-offset:1px}
+
+  .care{margin-top:12px; border:1px solid var(--line); background:var(--paper); border-radius:16px; overflow:hidden}
+  .care summary{list-style:none; cursor:pointer; padding:12px 13px; font-size:12.5px; font-weight:800; display:flex; align-items:center; gap:6px}
+  .care summary::-webkit-details-marker{display:none}
+  .care summary:after{content:"＋"; margin-left:auto; color:var(--ink3); font-weight:700}
+  .care[open] summary:after{content:"−"}
+  .care-body{padding:0 13px 12px; border-top:1px solid var(--line)}
+  .care-body h5{margin:11px 0 3px; font-size:11.5px; font-weight:800}
+  .care-body ul{margin:0; padding-left:2px; list-style:none}
+  .care-body li{font-size:11.5px; color:var(--ink2); line-height:1.65; padding-left:12px; position:relative}
+  .care-body li:before{content:"·"; position:absolute; left:2px; color:var(--blue); font-weight:800}
+  .care-body p{margin:9px 0 0; font-size:10.5px; color:var(--ink3); line-height:1.6}
+  .official{display:flex; flex-direction:column; gap:5px; margin-top:12px}
+  .official a{display:flex; align-items:center; gap:6px; font-size:11.5px; font-weight:700; color:var(--blue); background:var(--blue-soft); border:1px solid var(--blue-line); border-radius:11px; padding:9px 11px}
+  .official a span{margin-left:auto; font-size:10px; color:var(--ink3); font-weight:700}
+  .srcnote{margin:10px 0 0; font-size:10px; color:var(--ink3); line-height:1.6}
+
+  /* ── growth view ── */
+  .gcard{background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:14px}
+  .gcard h2{margin:0; font-family:var(--fd); font-size:18px; font-weight:600}
+  .gcard .gintro{margin:5px 0 12px; font-size:11px; color:var(--ink3); line-height:1.55}
+  .fields{display:flex; flex-direction:column; gap:9px}
+  .frow{display:grid; grid-template-columns:1fr; gap:9px}
+  .frow.two{grid-template-columns:1fr 1fr}
+  .field{display:flex; flex-direction:column; gap:4px; min-width:0}
+  .field>span{font-size:10.8px; color:var(--ink3); font-weight:700}
+  .field>span em{font-style:normal; font-size:9.5px; color:var(--ink3); font-weight:600; margin-left:3px}
+  .field input,.field textarea{width:100%; min-width:0; border:1px solid var(--line2); background:var(--soft); border-radius:11px; padding:9px 10px; font-size:13.5px; color:var(--ink); line-height:1.4}
+  .field textarea{resize:vertical; min-height:54px}
+  .field input:focus,.field textarea:focus{outline:2px solid var(--clay-line); outline-offset:1px}
+  .agehint{margin:0; font-size:10.5px; color:var(--ink3); padding-left:2px}
+  .agehint b{color:var(--clay); font-weight:800}
+  .factions{display:flex; gap:7px; margin-top:11px}
+  .factions .btn-main{font-size:12.5px; padding:11px}
+  .factions .btn-ghost{font-size:11.5px; padding:11px 12px}
+  .formerr{margin:8px 0 0; font-size:11px; color:var(--clay); font-weight:700}
+
+  .gempty{margin-top:12px; border:1.5px dashed var(--line2); border-radius:16px; padding:22px 16px; text-align:center; background:var(--paper)}
+  .gempty .ge-icon{font-size:26px}
+  .gempty h3{margin:7px 0 4px; font-size:13.5px; font-weight:800}
+  .gempty p{margin:0 auto; max-width:420px; font-size:11.5px; color:var(--ink3); line-height:1.65}
+  .gempty ul{margin:10px auto 0; padding:0; list-style:none; max-width:420px; text-align:left}
+  .gempty li{font-size:11px; color:var(--ink2); line-height:1.6; padding-left:14px; position:relative}
+  .gempty li:before{content:"·"; position:absolute; left:3px; color:var(--clay); font-weight:800}
+  .gempty button{margin-top:13px; font-size:11.5px; font-weight:800; color:var(--clay); border:1px solid var(--clay-line); background:var(--clay-soft); border-radius:999px; padding:8px 14px}
+
+  .gsum{margin-top:12px; background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:13px}
+  .gsum-top{display:flex; align-items:baseline; gap:7px; flex-wrap:wrap}
+  .gsum-top h3{margin:0; font-size:12.5px; font-weight:800}
+  .gsum-date{margin-left:auto; font-size:10.5px; color:var(--ink3); font-weight:700}
+  .gbadges{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; margin-top:9px}
+  .gbadge{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:8px 10px; min-width:0}
+  .gbadge .glabel{display:block; font-size:9.5px; color:var(--ink3); font-weight:800; letter-spacing:.02em}
+  .gbadge .gval{display:flex; align-items:baseline; gap:2px; margin-top:1px; min-width:0}
+  .gbadge b{font-family:var(--fd); font-size:18px; font-weight:600; line-height:1.15; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .gbadge .gunit{font-size:9.5px; color:var(--ink3); font-weight:700}
+  .gbadge .gdelta{display:inline-block; margin-top:2px; font-size:9.5px; font-weight:800; color:var(--blue); background:var(--blue-soft); border-radius:999px; padding:1px 6px}
+  .gbadge .gdelta.down{color:var(--clay); background:var(--clay-soft)}
+  .gbadge .gprev{display:block; margin-top:2px; font-size:9.5px; color:var(--ink3); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .charts{margin-top:9px; display:flex; flex-direction:column; gap:7px}
+  .chart{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:8px 10px 6px}
+  .chart-head{display:flex; align-items:baseline; gap:6px}
+  .chart-head span{font-size:10.5px; font-weight:800; color:var(--ink2)}
+  .chart-head b{margin-left:auto; font-size:11.5px; font-weight:800; color:var(--blue)}
+  .chart-head b.clay{color:var(--clay)}
+  .chart svg{display:block; width:100%; margin-top:2px}
+  .chart-foot{margin:2px 0 0; font-size:9.5px; color:var(--ink3); display:flex; gap:6px; flex-wrap:wrap}
+  .chart-foot span:last-child{margin-left:auto}
+
+  .ghead{display:flex; align-items:baseline; gap:6px; margin:16px 2px 7px}
+  .ghead h3{margin:0; font-size:12.5px; font-weight:800}
+  .ghead .gcount{margin-left:auto; font-size:10px; color:var(--ink3); font-weight:700}
+  .gitem{background:var(--card); border:1px solid var(--line); border-radius:15px; box-shadow:var(--shadow); padding:11px 12px; margin-bottom:8px}
+  .gi-top{display:flex; align-items:center; gap:6px; flex-wrap:wrap}
+  .gi-date{font-family:var(--fd); font-size:14px; font-weight:600}
+  .gi-age{font-size:9.5px; font-weight:800; color:var(--clay); background:var(--clay-soft); border:1px solid var(--clay-line); border-radius:999px; padding:1px 6px}
+  .gi-actions{margin-left:auto; display:flex; gap:4px}
+  .icon-btn{width:28px; height:28px; border-radius:9px; border:1px solid var(--line); background:var(--soft); font-size:12.5px; display:inline-flex; align-items:center; justify-content:center; color:var(--ink2)}
+  .icon-btn.armed{width:auto; padding:0 8px; font-size:10.5px; font-weight:800; color:var(--clay); border-color:var(--clay-line); background:var(--clay-soft)}
+  .gi-metrics{display:flex; gap:5px; flex-wrap:wrap; margin-top:7px}
+  .gm{font-size:10.5px; font-weight:700; color:var(--ink2); background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:3px 8px}
+  .gm b{font-weight:800; color:var(--ink)}
+  .gi-interest{margin:7px 0 0; font-size:11.5px; color:var(--ink2); line-height:1.55}
+  .gi-memo{margin:5px 0 0; font-size:11px; color:var(--ink3); line-height:1.55; white-space:pre-wrap; word-break:break-word}
+  .gactions{display:flex; gap:7px; margin-top:12px}
+  .gactions .btn-ghost{flex:1 1 auto; font-size:11.5px; padding:11px}
+
+  /* ── footer ── */
+  .footer-note{margin:20px 4px 0; font-size:10px; color:var(--ink3); line-height:1.7; text-align:center}
+  .footer-note b{color:var(--ink2)}
+  .footer-note .fbrand{display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:800; color:var(--sage); border:1px solid var(--sage-line); background:var(--sage-soft); border-radius:999px; padding:6px 12px; margin-bottom:8px}
+  .footer-note .fsep{margin:8px 0 0; font-size:9.5px; color:var(--ink3)}
+
+  /* ── sheet / toast ── */
+  .sheet{position:fixed; inset:0; z-index:90; background:rgba(24,26,18,.45); display:flex; align-items:flex-end; justify-content:center}
+  .sheet-card{width:100%; max-width:560px; max-height:88vh; background:var(--paper); border-radius:20px 20px 0 0; padding:14px 16px calc(16px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+  .sheet-head{display:flex; align-items:center; gap:8px; margin-bottom:8px}
+  .sheet-head h3{margin:0; font-family:var(--fd); font-size:17px; font-weight:600}
+  .xbtn{margin-left:auto; width:28px; height:28px; border-radius:50%; background:var(--soft); color:var(--ink3); font-size:12px}
+  .summary{flex:1 1 auto; overflow:auto; margin:0; padding:12px; background:var(--card); border:1px solid var(--line); border-radius:12px; font-family:var(--fb); font-size:11.5px; line-height:1.62; white-space:pre-wrap; word-break:break-word; user-select:text; -webkit-user-select:text}
+  .tip{margin:8px 0 0; font-size:10.5px; color:var(--ink3); line-height:1.5}
+  .sheet-actions{display:flex; gap:8px; margin-top:10px}
+  .sheet-actions button{flex:1 1 0; border-radius:12px; padding:11px; font-size:12.5px; font-weight:800}
+  #copyBtn,#shareCopy{background:var(--sage); color:#fff}
+  @media (prefers-color-scheme: dark){ #copyBtn,#shareCopy{color:#12180E} }
+  #closeBtn,#shareClose{border:1px solid var(--line2); color:var(--ink2); background:var(--card)}
+  .shareurl{width:100%; margin-top:2px; border:1px solid var(--line2); background:var(--soft); border-radius:11px; padding:10px; font-size:11.5px; color:var(--ink); user-select:text; -webkit-user-select:text}
+  .toast{position:fixed; left:50%; bottom:calc(20px + env(safe-area-inset-bottom)); transform:translate(-50%,18px); z-index:100;
+    background:#333A2C; color:#F6F3E7; border-radius:13px; padding:10px 15px; font-size:12px; font-weight:600;
+    opacity:0; pointer-events:none; transition:.2s; max-width:86vw; text-align:center}
+  .toast.show{opacity:1; transform:translate(-50%,0)}
+  @media (prefers-color-scheme: dark){ .toast{background:#EDEAD8; color:#23261C} }
+  @media (max-width:359px){
+    .mode-tab{font-size:11px}
+    .gbadges{grid-template-columns:1fr}
+    .frow.two{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="cover">
+    <p class="brandline">
+      <a href="https://link.inpock.co.kr/twoai" target="_blank" rel="noopener">투아이맘 <span>@twoai_mom</span></a>
+      <span class="dot"></span><span>육아수첩</span>
+    </p>
+    <div class="covertop">
+      <div class="ctext">
+        <h1>투아이 아기 발달 체크리스트</h1>
+      </div>
+      <button class="share-btn" type="button" id="shareBtn" aria-label="이 앱 공유하기"><span aria-hidden="true">↗</span>공유</button>
+    </div>
+    <p class="sub">CDC 2022 마일스톤 159개 · 국가예방접종 34개 · 성장기록</p>
+
+    <div class="child-line" id="childLine" hidden>
+      <span aria-hidden="true">👶</span>
+      <span id="childText"></span>
+      <button class="nowbtn" type="button" id="nowBtn">지금 단계로</button>
+    </div>
+
+    <details class="birth" id="birthBox">
+      <summary>
+        <span class="bemoji" aria-hidden="true">🎂</span>
+        <span class="btitle">우리 아기 생일 넣기</span>
+        <span class="bstate" id="birthState">생일을 넣으면 개월수에 맞춰 열려요</span>
+      </summary>
+      <div class="bbody">
+        <p class="bguide">생일을 넣으면 지금 개월수를 계산해서 맞는 발달 단계로 바로 이동하고, 접종 시기와 성장기록 개월 수도 함께 표시해요.</p>
+        <div class="brow">
+          <label class="field"><span>출생일</span><input type="date" id="birthInput"></label>
+          <button class="btn-main" type="button" id="birthSave">저장</button>
+          <button class="btn-ghost" type="button" id="birthClear" hidden>지우기</button>
+        </div>
+        <p class="bnote">생일도 내 폰 브라우저에만 저장돼요. 언제든 지울 수 있어요.</p>
+      </div>
+    </details>
+
+    <p class="privacy">🔒 체크·접종·메모는 내 폰 브라우저에만 저장되고 외부로 전송되지 않아요</p>
+  </header>
+
+  <div class="topbar">
+    <div class="modes" role="tablist" aria-label="화면 선택">
+      <button class="mode-tab on" type="button" role="tab" data-mode="dev" aria-selected="true">📋 발달 · 검진</button>
+      <button class="mode-tab" type="button" role="tab" data-mode="vax" aria-selected="false">💉 예방접종</button>
+      <button class="mode-tab" type="button" role="tab" data-mode="growth" aria-selected="false">📏 성장기록</button>
+    </div>
+    <div class="stagebar" id="stagebar">
+      <div class="stages" id="stages" role="tablist" aria-label="개월수 단계">
+<button class="stage-tab on" type="button" role="tab" data-s="2m" aria-selected="true"><span class="sl">2개월</span><span class="sc" data-tabcount="2m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="4m" aria-selected="false"><span class="sl">4개월</span><span class="sc" data-tabcount="4m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="6m" aria-selected="false"><span class="sl">6개월</span><span class="sc" data-tabcount="6m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="9m" aria-selected="false"><span class="sl">9개월</span><span class="sc" data-tabcount="9m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="12m" aria-selected="false"><span class="sl">12개월</span><span class="sc" data-tabcount="12m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="15m" aria-selected="false"><span class="sl">15개월</span><span class="sc" data-tabcount="15m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="18m" aria-selected="false"><span class="sl">18개월</span><span class="sc" data-tabcount="18m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="24m" aria-selected="false"><span class="sl">24개월</span><span class="sc" data-tabcount="24m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="30m" aria-selected="false"><span class="sl">30개월</span><span class="sc" data-tabcount="30m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="36m" aria-selected="false"><span class="sl">3세</span><span class="sc" data-tabcount="36m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="48m" aria-selected="false"><span class="sl">4세</span><span class="sc" data-tabcount="48m">0</span></button>
+<button class="stage-tab" type="button" role="tab" data-s="60m" aria-selected="false"><span class="sl">5세</span><span class="sc" data-tabcount="60m">0</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="view" id="view-dev" data-view="dev">
+
+    <section class="panel" id="p-2m" data-stage="2m" data-total="11" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">2개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 11 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="dtap1,ipv1,hib1,pcv1,rv1"><button class="vb-head" type="button" data-jump-group="g2"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/5</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="dtap1" title="">DTaP 1차</button><button class="vchip" type="button" data-jump-vid="ipv1" title="">폴리오(IPV) 1차</button><button class="vchip" type="button" data-jump-vid="hib1" title="">Hib 1차</button><button class="vchip" type="button" data-jump-vid="pcv1" title="">폐렴구균(PCV) 1차</button><button class="vchip" type="button" data-jump-vid="rv1" title="">로타바이러스 1차</button></div><p class="vb-note">2개월에 함께 맞는 경우가 많아요. 1개월까지 BCG·B형간염 2차를 챙겼는지도 확인해 보세요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 1차 완료 · 2차 예정</span><span class="gperiod">1차 생후 14~35일 / 2차 생후 4~6개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 건강교육</p>
+        <p class="gpoint">1차에서 체중·키·머리둘레와 수유·수면을 확인했어요. 2차(4~6개월)부터는 발달선별검사 상담이 더해집니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="2m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">말을 걸거나 안아 올리면 울음을 그친다</span></button><button class="ms" type="button" data-stage="2m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">얼굴을 바라본다</span></button><button class="ms" type="button" data-stage="2m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">다가가면 반가운 듯 보인다</span></button><button class="ms" type="button" data-stage="2m" data-d="social" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">말을 걸거나 웃으면 따라 웃는다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="2m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">우는 것 말고 다른 소리를 낸다</span></button><button class="ms" type="button" data-stage="2m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">큰 소리에 반응한다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="2m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">사람이 움직이면 눈으로 따라본다</span></button><button class="ms" type="button" data-stage="2m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">장난감을 몇 초 동안 바라본다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="2m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엎드리면 고개를 든다</span></button><button class="ms" type="button" data-stage="2m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 팔과 두 다리를 활발히 움직인다</span></button><button class="ms" type="button" data-stage="2m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손을 잠깐 펼친다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>얼굴을 20~30cm 거리에 두고 표정 지어 보이기</li><li>수유·기저귀 갈 때 조용히 말 걸어 주기</li><li>흑백 그림 카드를 천천히 보여 주기</li><li>하루 여러 번 짧게 엎드려 터미타임</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>큰 소리에 반응하지 않는다</li><li>눈을 거의 맞추지 않는다</li><li>달래도 계속 고음으로 운다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-2m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-2m" data-memo="2m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="2m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-4m" data-stage="4m" data-total="13" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">4개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 13 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="dtap2,ipv2,hib2,pcv2,rv2"><button class="vb-head" type="button" data-jump-group="g4"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/5</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="dtap2" title="">DTaP 2차</button><button class="vchip" type="button" data-jump-vid="ipv2" title="">폴리오(IPV) 2차</button><button class="vchip" type="button" data-jump-vid="hib2" title="">Hib 2차</button><button class="vchip" type="button" data-jump-vid="pcv2" title="">폐렴구균(PCV) 2차</button><button class="vchip" type="button" data-jump-vid="rv2" title="">로타바이러스 2차</button></div><p class="vb-note">1차와 같은 제품으로 맞아요. 로타는 1차에 맞은 백신으로 끝까지 접종해요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 2차</span><span class="gperiod">생후 4~6개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 건강교육</p>
+        <p class="gpoint">목 가누기와 소리 반응을 확인해요. DTP·폴리오·폐렴구균 등 이 시기 예방접종 일정도 함께 챙기세요.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="4m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">스스로 웃어 관심을 끈다</span></button><button class="ms" type="button" data-stage="4m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">웃기려 하면 까르르 웃는다</span></button><button class="ms" type="button" data-stage="4m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">쳐다보거나 몸을 움직여 관심을 끈다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="4m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘우~’ ‘아~’ 소리를 낸다</span></button><button class="ms" type="button" data-stage="4m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">말을 걸면 소리로 답한다</span></button><button class="ms" type="button" data-stage="4m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">목소리가 들리는 쪽으로 고개를 돌린다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="4m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">배고프면 젖병·가슴을 보고 입을 벌린다</span></button><button class="ms" type="button" data-stage="4m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">자기 손을 신기하게 바라본다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/5</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="4m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">안았을 때 목을 가눈다</span></button><button class="ms" type="button" data-stage="4m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손에 쥐여 주면 장난감을 잡는다</span></button><button class="ms" type="button" data-stage="4m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">팔을 휘둘러 장난감을 친다</span></button><button class="ms" type="button" data-stage="4m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손을 입으로 가져간다</span></button><button class="ms" type="button" data-stage="4m" data-d="move" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엎드려 팔꿈치로 몸을 민다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>딸랑이를 쥐여 주고 흔들어 보기</li><li>거울 앞에서 이름 불러 주기</li><li>‘까꿍’ 놀이 시작하기</li><li>엎드려 놀 때 앞에 장난감 두기</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>소리에 반응하지 않는다</li><li>목을 전혀 가누지 못한다</li><li>쥐여 준 장난감을 잡지 않는다</li><li>눈동자가 계속 한쪽으로 쏠린다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-4m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-4m" data-memo="4m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="4m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-6m" data-stage="6m" data-total="12" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">6개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 12 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="dtap3,ipv3,hib3,pcv3,hepb3,rv3,flu"><button class="vb-head" type="button" data-jump-group="g6"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/7</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="dtap3" title="">DTaP 3차</button><button class="vchip" type="button" data-jump-vid="ipv3" title="">폴리오(IPV) 3차</button><button class="vchip" type="button" data-jump-vid="hib3" title="">Hib 3차</button><button class="vchip" type="button" data-jump-vid="pcv3" title="">폐렴구균(PCV) 3차</button><button class="vchip" type="button" data-jump-vid="hepb3" title="">B형간염 3차</button><button class="vchip" type="button" data-jump-vid="rv3" title="">로타바이러스 3차</button><button class="vchip" type="button" data-jump-vid="flu" title="매년 가을~겨울">인플루엔자(독감)</button></div><p class="vb-note">이번 달부터 독감 접종도 시작해요. 로타 3차는 5가 백신만 해당해요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 2차 마지막 구간 · 3차 예정</span><span class="gperiod">2차 생후 4~6개월 / 3차 생후 9~12개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 건강교육</p>
+        <p class="gpoint">뒤집기와 옹알이를 확인해요. 3차(9~12개월)부터 발달선별검사와 상담이 시작됩니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="6m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">낯익은 사람을 안다</span></button><button class="ms" type="button" data-stage="6m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">거울 속 자기 모습을 좋아한다</span></button><button class="ms" type="button" data-stage="6m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">크게 웃는다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="6m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">소리를 주고받으며 차례를 지킨다</span></button><button class="ms" type="button" data-stage="6m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘부르르’ 침을 불며 논다</span></button><button class="ms" type="button" data-stage="6m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">꺄르르 소리를 지른다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="6m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">물건을 입에 넣어 살핀다</span></button><button class="ms" type="button" data-stage="6m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">갖고 싶은 장난감을 손 뻗어 잡는다</span></button><button class="ms" type="button" data-stage="6m" data-d="cog" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">더 먹기 싫으면 입을 다문다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="6m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엎드린 자세에서 뒤집는다</span></button><button class="ms" type="button" data-stage="6m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엎드려 팔을 쭉 펴고 몸을 민다</span></button><button class="ms" type="button" data-stage="6m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">앉을 때 손을 짚어 버틴다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>이유식 재료 냄새·촉감 맛보기</li><li>블록 두 개 부딪쳐 소리 내기</li><li>까꿍·도리도리 놀이</li><li>거울 앞에서 엄마·아기 얼굴 짚기</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>소리를 내지 않는다</li><li>뒤집기를 못 한다</li><li>낯익은 사람과 낯선 사람을 구분하지 않는다</li><li>잘 웃지 않는다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-6m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-6m" data-memo="6m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="6m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-9m" data-stage="9m" data-total="13" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">9개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 13 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage=""><button class="vb-head" type="button" data-jump-group="g12"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-arrow">다음 접종 보기 →</span></button><div class="vb-chips"></div><p class="vb-note">이 시기 새 국가예방접종은 없어요. 다음은 12~15개월 MMR·수두·Hib 4차·PCV 4차예요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 3차</span><span class="gperiod">생후 9~12개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">앉기, 이름 반응, 손가락으로 집기를 확인해요. 발달선별검사 결과는 검진기관에서 함께 상담해 줍니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/5</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="9m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">낯선 사람에게 수줍어하거나 매달린다</span></button><button class="ms" type="button" data-stage="9m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">여러 가지 표정을 짓는다</span></button><button class="ms" type="button" data-stage="9m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">이름을 부르면 쳐다본다</span></button><button class="ms" type="button" data-stage="9m" data-d="social" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엄마가 나가면 보거나 손을 뻗거나 운다</span></button><button class="ms" type="button" data-stage="9m" data-d="social" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">까꿍 놀이에 웃는다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="9m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘마마마마’ ‘바바바바’ 같은 소리를 낸다</span></button><button class="ms" type="button" data-stage="9m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">안아 달라고 팔을 든다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="9m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">떨어진 물건을 사라진 뒤에도 찾는다</span></button><button class="ms" type="button" data-stage="9m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 물건을 부딪쳐 소리를 낸다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="9m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">혼자 앉은 자세로 일어난다</span></button><button class="ms" type="button" data-stage="9m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">물건을 한 손에서 다른 손으로 옮긴다</span></button><button class="ms" type="button" data-stage="9m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손가락으로 음식을 긁어 모은다</span></button><button class="ms" type="button" data-stage="9m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">혼자 앉는다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>까꿍·숨바꼭질 놀이</li><li>컵에 블록 넣고 빼기</li><li>손가락 음식 집어 먹기</li><li>이름 부르고 쳐다보는지 확인하기</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>혼자 앉지 못한다</li><li>이름을 불러도 쳐다보지 않는다</li><li>옹알이가 없다</li><li>물건에 손을 뻗지 않는다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-9m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-9m" data-memo="9m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="9m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-12m" data-stage="12m" data-total="10" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">12개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 10 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="hib4,pcv4,mmr1,var1,hepa1,je1"><button class="vb-head" type="button" data-jump-group="g12"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/6</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="hib4" title="">Hib 4차</button><button class="vchip" type="button" data-jump-vid="pcv4" title="">폐렴구균(PCV) 4차</button><button class="vchip" type="button" data-jump-vid="mmr1" title="">MMR 1차</button><button class="vchip" type="button" data-jump-vid="var1" title="">수두 1차</button><button class="vchip" type="button" data-jump-vid="hepa1" title="1차 접종">A형간염 1차</button><button class="vchip" type="button" data-jump-vid="je1" title="1차 접종">일본뇌염 1차</button></div><p class="vb-note">12~15개월 접종이 몰려 있어요. 같은 날 여러 개를 함께 맞기도 해요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 3차 마지막 구간 · 4차 예정</span><span class="gperiod">3차 생후 9~12개월 / 4차 생후 18~24개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">잡고 서기·걷기 시작과 첫 단어를 확인해요. MMR·수두 등 12~15개월 예방접종도 확인하세요.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/1</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="12m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">짝짜꿍 같은 놀이를 한다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="12m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘바이바이’ 하며 손을 흔든다</span></button><button class="ms" type="button" data-stage="12m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엄마·아빠를 부른다(또는 다른 별명)</span></button><button class="ms" type="button" data-stage="12m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘안 돼’를 알아듣는다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="12m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">컵에 블록을 넣는 등 통에 물건을 담는다</span></button><button class="ms" type="button" data-stage="12m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">숨긴 물건을 찾는다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="12m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">잡고 일어선다</span></button><button class="ms" type="button" data-stage="12m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">가구를 잡고 걷는다</span></button><button class="ms" type="button" data-stage="12m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">컵에 입 대고 물을 마신다(받쳐 줄 때)</span></button><button class="ms" type="button" data-stage="12m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엄지와 검지로 작은 음식을 집는다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>짝짜꿍·바이바이 놀이</li><li>블록 쌓고 무너뜨리기</li><li>그림책에서 이름 짚어 주기</li><li>컵에 담고 쏟기 놀이</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>기지 않는다</li><li>손을 흔들지 않는다</li><li>‘안 돼’를 못 알아듣는다</li><li>한 번이라도 냈던 소리를 잃는다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-12m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-12m" data-memo="12m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="12m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-15m" data-stage="15m" data-total="13" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">15개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 13 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="dtap4"><button class="vb-head" type="button" data-jump-group="g15"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/1</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="dtap4" title="">DTaP 4차</button></div><p class="vb-note">DTaP 4차는 15~18개월 사이에 맞아요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 4차 예정</span><span class="gperiod">생후 18~24개월 · 구강검진 18~29개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">혼자 걷기와 첫 단어 수를 확인해요. 4차 검진 때 구강검진도 함께 받을 수 있어요.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/5</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="15m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">다른 아이가 하는 놀이를 따라 한다</span></button><button class="ms" type="button" data-stage="15m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">좋아하는 물건을 보여 준다</span></button><button class="ms" type="button" data-stage="15m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">신나면 박수 친다</span></button><button class="ms" type="button" data-stage="15m" data-d="social" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">인형을 안아 준다</span></button><button class="ms" type="button" data-stage="15m" data-d="social" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">안기·뽀뽀로 애정을 표현한다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="15m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘마마’ ‘다다’ 외에 한두 단어를 따라 말한다</span></button><button class="ms" type="button" data-stage="15m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">이름을 말하면 익숙한 물건을 본다</span></button><button class="ms" type="button" data-stage="15m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손짓과 말을 함께 하면 지시를 따른다</span></button><button class="ms" type="button" data-stage="15m" data-d="lang" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">원하는 것을 달라고 손가락으로 가리킨다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="15m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">전화·컵·책을 제대로 쓰려고 한다</span></button><button class="ms" type="button" data-stage="15m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">작은 블록을 2개 쌓는다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="15m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">혼자 몇 걸음 걷는다</span></button><button class="ms" type="button" data-stage="15m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손가락으로 음식을 집어 먹는다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>블록 2개 쌓기</li><li>그림책에서 ‘컵 어디?’ 찾기</li><li>밀고 당기는 장난감</li><li>‘공 가져와’ 같은 간단한 심부름</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>걸음마를 시작하지 않는다</li><li>단어가 없다</li><li>눈을 거의 맞추지 않는다</li><li>하던 것을 못 하게 된다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-15m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-15m" data-memo="15m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="15m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-18m" data-stage="18m" data-total="15" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">18개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 15 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="hepa2,je2"><button class="vb-head" type="button" data-jump-group="g2nd"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/2</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="hepa2" title="A형간염 6~12개월 후 / 일본뇌염 사백신 1개월·생백신 12개월 후">A형간염 2차</button><button class="vchip" type="button" data-jump-vid="je2" title="A형간염 6~12개월 후 / 일본뇌염 사백신 1개월·생백신 12개월 후">일본뇌염 2차</button></div><p class="vb-note">A형간염 2차(1차 6~12개월 후)와 일본뇌염 2차 시기예요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 4차</span><span class="gperiod">생후 18~24개월 · 구강검진 18~29개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">걷기, 가리키기, 세 단어를 확인해요. 자폐 스펙트럼 선별(M-CHAT)을 함께 하는 기관도 많습니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/5</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="18m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">떨어져 놀다가도 엄마가 가까이 있는지 본다</span></button><button class="ms" type="button" data-stage="18m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">흥미로운 것을 가리켜 보여 준다</span></button><button class="ms" type="button" data-stage="18m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손 씻으라고 하면 손을 내민다</span></button><button class="ms" type="button" data-stage="18m" data-d="social" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">책을 함께 보며 몇 장 넘긴다</span></button><button class="ms" type="button" data-stage="18m" data-d="social" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">옷 입을 때 팔·발을 내밀어 돕는다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="18m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘마마’ ‘다다’ 외에 세 단어 이상 말하려 한다</span></button><button class="ms" type="button" data-stage="18m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손짓 없이 한 단계 지시를 따른다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="18m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">엄마가 청소하는 것을 따라 한다</span></button><button class="ms" type="button" data-stage="18m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">장난감 자동차를 밀며 논다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/6</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="18m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">혼자 걷는다</span></button><button class="ms" type="button" data-stage="18m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">끼적끼적 그린다</span></button><button class="ms" type="button" data-stage="18m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">컵으로 물을 마신다(흘리기도)</span></button><button class="ms" type="button" data-stage="18m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손으로 음식을 먹는다</span></button><button class="ms" type="button" data-stage="18m" data-d="move" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">숟가락을 쓰려 한다</span></button><button class="ms" type="button" data-stage="18m" data-d="move" data-i="5" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">소파·의자에 오르내린다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>소파 오르내리기</li><li>크레용으로 끼적이기</li><li>전화 받는 흉내 같은 역할놀이</li><li>몸 부위 이름 놀이</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>혼자 걷지 못한다</li><li>세 단어 이상 말하지 않는다</li><li>손가락으로 가리키지 않는다</li><li>옹알이가 갑자기 줄었다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-18m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-18m" data-memo="18m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="18m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-24m" data-stage="24m" data-total="13" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">24개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 13 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="je3"><button class="vb-head" type="button" data-jump-group="g24"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/1</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="je3" title="">일본뇌염 3차(사백신) 또는 2차(생백신)</button></div><p class="vb-note">일본뇌염 3차(사백신)는 24~35개월, 2차 후 11개월에 맞아요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 4차 마지막 구간 · 5차 예정</span><span class="gperiod">4차 생후 18~24개월 / 5차 생후 30~36개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">두 단어 조합과 뛰기를 확인해요. 5차(30~36개월) 검진표가 오면 미루지 말고 예약하세요.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="24m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">다른 사람이 다치거나 속상해하면 알아챈다</span></button><button class="ms" type="button" data-stage="24m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">낯선 상황에서 엄마 얼굴을 보며 반응을 살핀다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="24m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">책에서 ‘곰 어디 있지?’ 하면 가리킨다</span></button><button class="ms" type="button" data-stage="24m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 단어를 붙여 말한다(‘우유 더’)</span></button><button class="ms" type="button" data-stage="24m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">몸 부위 두 곳을 가리킨다</span></button><button class="ms" type="button" data-stage="24m" data-d="lang" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">손 흔들기 외에 뽀뽀·끄덕임 같은 몸짓을 쓴다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="24m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">한 손에 물건을 들고 다른 손으로 뚜껑을 연다</span></button><button class="ms" type="button" data-stage="24m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">장난감의 스위치·손잡이를 눌러 본다</span></button><button class="ms" type="button" data-stage="24m" data-d="cog" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 장난감을 함께 가지고 논다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="24m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">공을 찬다</span></button><button class="ms" type="button" data-stage="24m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">뛴다</span></button><button class="ms" type="button" data-stage="24m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">계단 몇 칸을 걸어 오른다</span></button><button class="ms" type="button" data-stage="24m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">숟가락으로 먹는다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>공 차기·계단 오르기</li><li>두 단어 문장 늘려 주기(‘우유 더 줘’)</li><li>색·모양 분류 놀이</li><li>숟가락 스스로 뜨게 두기</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>두 단어를 붙여 말하지 않는다</li><li>따라 하지 않는다</li><li>또래·어른에게 관심이 거의 없다</li><li>하던 기술을 잃는다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-24m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-24m" data-memo="24m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="24m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-30m" data-stage="30m" data-total="15" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">30개월</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 15 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="je3"><button class="vb-head" type="button" data-jump-group="g24"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/1</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="je3" title="">일본뇌염 3차(사백신) 또는 2차(생백신)</button></div><p class="vb-note">아직 일본뇌염 3차 전이라면 이 시기에 챙겨요. 다음은 4세 접종이에요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 5차</span><span class="gperiod">생후 30~36개월 · 구강검진 30~41개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">두 단어 이상 문장, 두 단계 지시, 뛰기·계단을 확인해요. 대소변 가리기 준비도 함께 상담해 보세요.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="30m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">또래 옆에서 놀고 때때로 함께 논다</span></button><button class="ms" type="button" data-stage="30m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘이거 봐!’ 하며 자기가 한 것을 보여 준다</span></button><button class="ms" type="button" data-stage="30m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘정리하자’ 하면 장난감을 줍는 등 간단한 루틴을 따른다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="30m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">50단어 정도 말한다</span></button><button class="ms" type="button" data-stage="30m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">동사 하나를 넣어 두 단어 이상 붙여 말한다(‘강아지 달려’)</span></button><button class="ms" type="button" data-stage="30m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">책에서 ‘이게 뭐야?’ 하면 이름을 말한다</span></button><button class="ms" type="button" data-stage="30m" data-d="lang" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘나’ ‘내’ ‘우리’ 같은 말을 쓴다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="30m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">블록을 인형에게 밥 먹이듯 흉내 낸다</span></button><button class="ms" type="button" data-stage="30m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">발판을 딛고 올라가 물건을 꺼내는 등 간단히 문제를 푼다</span></button><button class="ms" type="button" data-stage="30m" data-d="cog" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 단계 지시를 따른다(‘장난감 내려놓고 문 닫아’)</span></button><button class="ms" type="button" data-stage="30m" data-d="cog" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">한 가지 색을 안다(빨간 크레용을 가리킨다)</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="30m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">문손잡이를 돌리거나 뚜껑을 돌려 여는 등 손으로 비튼다</span></button><button class="ms" type="button" data-stage="30m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">바지·겉옷을 스스로 벗는다</span></button><button class="ms" type="button" data-stage="30m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 발로 뛰어오른다</span></button><button class="ms" type="button" data-stage="30m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">책장을 한 장씩 넘긴다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>부엌·병원 역할놀이</li><li>퍼즐 2~4조각 맞추기</li><li>‘정리하자’ 루틴 놀이</li><li>두 단계 지시 게임</li><li>색 이름 짚어 주기</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>단어가 50개에 못 미친다</li><li>두 단어를 붙이지 않는다</li><li>이름을 불러도 반응이 없다</li><li>눈 맞춤·상호작용이 거의 없다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-30m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-30m" data-memo="30m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="30m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-36m" data-stage="36m" data-total="12" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">3세</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 12 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage=""><button class="vb-head" type="button" data-jump-group="g4y"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-arrow">다음 접종 보기 →</span></button><div class="vb-chips"></div><p class="vb-note">다음은 4~6세 접종이에요(DTaP 5차·IPV 4차·MMR 2차).</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 5차 지난 구간 · 6차 예정</span><span class="gperiod">5차 생후 30~36개월 / 6차 생후 42~48개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">질문하기와 또래 놀이를 확인해요. 6차(42~48개월)에는 귓속말검사가 들어갑니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="36m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">어린이집 등에서 헤어져도 10분 안에 진정한다</span></button><button class="ms" type="button" data-stage="36m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">또래에게 관심을 갖고 놀이에 끼어든다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/5</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="36m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 번 이상 주고받는 대화를 한다</span></button><button class="ms" type="button" data-stage="36m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘누구’ ‘뭐’ ‘어디’ ‘왜’ 질문을 한다</span></button><button class="ms" type="button" data-stage="36m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">그림·책에서 무슨 행동인지 말한다</span></button><button class="ms" type="button" data-stage="36m" data-d="lang" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">자기 이름을 말한다</span></button><button class="ms" type="button" data-stage="36m" data-d="lang" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">대부분 알아들을 수 있게 말한다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="36m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">따라 그리면 동그라미를 그린다</span></button><button class="ms" type="button" data-stage="36m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">뜨겁다고 하면 손대지 않는다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="36m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">큰 구슬·국수를 실에 꿴다</span></button><button class="ms" type="button" data-stage="36m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">바지·겉옷을 스스로 입는다</span></button><button class="ms" type="button" data-stage="36m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">포크를 쓴다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>가위·점토로 손 힘 기르기</li><li>가게 놀이 같은 역할극</li><li>‘왜?’ 질문 받아 주기</li><li>계단·공놀이</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>말이 대부분 알아듣기 어렵다</li><li>계단을 오르내리지 못한다</li><li>또래와 놀지 않는다</li><li>하던 말을 잃는다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-36m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-36m" data-memo="36m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="36m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-48m" data-stage="48m" data-total="17" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">4세</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 17 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="dtap5,ipv4,mmr2"><button class="vb-head" type="button" data-jump-group="g4y"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/3</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="dtap5" title="">DTaP 5차</button><button class="vchip" type="button" data-jump-vid="ipv4" title="">폴리오(IPV) 4차</button><button class="vchip" type="button" data-jump-vid="mmr2" title="">MMR 2차</button></div><p class="vb-note">4~6세에 한꺼번에 챙기는 접종이에요. 취학 전에 확인해 두면 좋아요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 6차</span><span class="gperiod">생후 42~48개월 · 구강검진 42~53개월</span></div>
+        <p class="gitems">문진·진찰(귓속말검사) · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">네 단어 문장, 역할놀이, 한 발 뛰기를 확인해요. 귓속말검사로 청력을 함께 봅니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/6</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="48m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">교사·영웅·강아지 등으로 변신해 논다</span></button><button class="ms" type="button" data-stage="48m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">친구에게 먼저 놀자고 한다</span></button><button class="ms" type="button" data-stage="48m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">우는 친구를 안아 주며 위로한다</span></button><button class="ms" type="button" data-stage="48m" data-d="social" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">높은 곳에서 뛰지 않는 등 위험을 피한다</span></button><button class="ms" type="button" data-stage="48m" data-d="social" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘도와주는 사람’ 역할을 좋아한다</span></button><button class="ms" type="button" data-stage="48m" data-d="social" data-i="5" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">장소에 맞게 행동을 바꾼다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="48m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">네 단어 이상 문장을 말한다</span></button><button class="ms" type="button" data-stage="48m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">노래·이야기의 가사를 일부 말한다</span></button><button class="ms" type="button" data-stage="48m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">오늘 있었던 일을 한 가지 말한다</span></button><button class="ms" type="button" data-stage="48m" data-d="lang" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘코트는 왜 쓰는 거야?’ 같은 질문에 답한다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="48m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">색 몇 가지 이름을 댄다</span></button><button class="ms" type="button" data-stage="48m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">아는 이야기의 다음 장면을 말한다</span></button><button class="ms" type="button" data-stage="48m" data-d="cog" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">세 부위 이상 그린 사람 그림을 그린다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="48m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">큰 공을 대부분 받는다</span></button><button class="ms" type="button" data-stage="48m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">지켜보면 음식을 덜거나 물을 따른다</span></button><button class="ms" type="button" data-stage="48m" data-d="move" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">단추 몇 개를 푼다</span></button><button class="ms" type="button" data-stage="48m" data-d="move" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">크레용을 손가락으로 잡는다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>보드게임으로 차례 지키기</li><li>이야기 이어 짓기</li><li>가위로 오리기</li><li>숫자·글자 놀이</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>두세 단어 문장만 말한다</li><li>‘왜’ 질문에 답하지 못한다</li><li>역할놀이를 하지 않는다</li><li>지시를 거의 이해하지 못한다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-48m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-48m" data-memo="48m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="48m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <section class="panel" id="p-60m" data-stage="60m" data-total="15" hidden>
+      <div class="stage-head">
+        <div class="stage-title"><span class="age">5세</span><span class="age-sub">또래 75%가 하는 것</span></div>
+        <div class="stage-prog">
+          <div class="bar"><i data-bar></i></div>
+          <p class="ptext"><b data-done>0</b> / 15 항목 · <span data-pct>0%</span></p>
+        </div>
+      </div>
+
+      <div class="vaxbox" data-vaxstage="je4"><button class="vb-head" type="button" data-jump-group="g6y"><span class="vb-title">💉 이 시기 예방접종</span><span class="vb-count" data-vaxcount>0/1</span><span class="vb-arrow">접종 탭 →</span></button><div class="vb-chips"><button class="vchip" type="button" data-jump-vid="je4" title="">일본뇌염 4차(사백신)</button></div><p class="vb-note">6세에 일본뇌염 4차를 맞아요. 취학 전 접종 확인에도 좋은 시기예요.</p></div>
+
+      <div class="guide">
+        <div class="guide-top"><span class="gtag">건강검진 7차</span><span class="gperiod">생후 54~60개월 · 구강검진 54~65개월</span></div>
+        <p class="gitems">문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육</p>
+        <p class="gpoint">이야기하기, 10까지 세기, 단추 잠그기를 확인해요. 취학 전 준비 검진으로도 활용됩니다.</p>
+        <a class="glink" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04800m01.do" target="_blank" rel="noopener">국민건강보험 영유아 건강검진 안내 ↗</a>
+      </div>
+
+      <div class="domsum" data-domsum></div>
+      
+      <section class="domain" data-d="social">
+        <h3><span class="dem">💛</span>사회성·정서<span class="dc" data-count="social">0/3</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="60m" data-d="social" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">규칙을 지키고 차례를 지킨다</span></button><button class="ms" type="button" data-stage="60m" data-d="social" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">노래하고 춤추고 역할극을 보여 준다</span></button><button class="ms" type="button" data-stage="60m" data-d="social" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">양말 짝 맞추기·식탁 치우기 같은 집안일을 한다</span></button></div>
+      </section>
+      <section class="domain" data-d="lang">
+        <h3><span class="dem">💬</span>언어·의사소통<span class="dc" data-count="lang">0/4</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="60m" data-d="lang" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">두 사건 이상이 담긴 이야기를 한다</span></button><button class="ms" type="button" data-stage="60m" data-d="lang" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">책을 읽고 나서 질문에 답한다</span></button><button class="ms" type="button" data-stage="60m" data-d="lang" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">세 번 이상 대화를 이어 간다</span></button><button class="ms" type="button" data-stage="60m" data-d="lang" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">간단한 운율을 알아듣고 쓴다</span></button></div>
+      </section>
+      <section class="domain" data-d="cog">
+        <h3><span class="dem">🧠</span>인지<span class="dc" data-count="cog">0/6</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="60m" data-d="cog" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">10까지 센다</span></button><button class="ms" type="button" data-stage="60m" data-d="cog" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">1~5 사이 숫자를 가리키면 말한다</span></button><button class="ms" type="button" data-stage="60m" data-d="cog" data-i="2" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">‘어제’ ‘내일’ ‘아침’ ‘밤’ 같은 말을 쓴다</span></button><button class="ms" type="button" data-stage="60m" data-d="cog" data-i="3" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">책 읽기·미술 활동에 5~10분 집중한다</span></button><button class="ms" type="button" data-stage="60m" data-d="cog" data-i="4" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">자기 이름의 글자를 쓴다</span></button><button class="ms" type="button" data-stage="60m" data-d="cog" data-i="5" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">몇 글자를 알아본다</span></button></div>
+      </section>
+      <section class="domain" data-d="move">
+        <h3><span class="dem">🏃</span>대근육·소근육<span class="dc" data-count="move">0/2</span></h3>
+        <div class="mslist"><button class="ms" type="button" data-stage="60m" data-d="move" data-i="0" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">단추 몇 개를 잠근다</span></button><button class="ms" type="button" data-stage="60m" data-d="move" data-i="1" aria-pressed="false"><span class="stamp" aria-hidden="true"></span><span class="txt">한 발로 깡충 뛴다</span></button></div>
+      </section>
+
+      <div class="notice">
+        <h4>💡 이 시기 추천 발달 놀이</h4>
+        <ul class="play"><li>규칙 있는 게임</li><li>줄넘기·한 발 뛰기</li><li>자기 이름 써 보기</li><li>그림일기 이야기 나누기</li></ul>
+      </div>
+      <div class="notice warn">
+        <h4>⚠️ 소아과 상담을 권하는 신호</h4>
+        <ul class="flag"><li>또래와 놀이를 못 한다</li><li>이야기를 못 한다</li><li>규칙을 거의 이해하지 못한다</li><li>또래보다 모든 발달이 크게 늦다</li></ul>
+        <p class="warn-sub">하나라도 해당되거나 <b>하던 기술을 잃었다면</b> 미루지 말고 소아과에서 발달선별검사를 받아 보세요.</p>
+      </div>
+
+      <div class="memo">
+        <label for="memo-60m">📝 우리 아이 성장 메모 <span class="memo-sub">소아과에서 물어볼 것</span></label>
+        <textarea id="memo-60m" data-memo="60m" rows="3" placeholder="예: 계단 오를 때 아직 한 발만 써요. 검진 때 물어봐도 될까요?"></textarea>
+        <p class="memo-state" data-memostate>입력하면 자동 저장돼요</p>
+      </div>
+
+      <div class="stage-actions">
+        <button class="btn-main" type="button" data-summary>체크 결과 요약 보기</button>
+        <button class="btn-ghost" type="button" data-reset="60m">이 단계 체크 지우기</button>
+      </div>
+    </section>
+    <p class="srcnote" style="text-align:center">CDC 마일스톤은 <b>또래 75%가 하는 것</b>이 기준이라 절대 기준이 아니에요. 못 하는 항목이 조금 있어도 괜찮아요.<br>다만 <b>하던 기술을 잃었거나</b> 걱정되는 항목이 있으면 소아과에서 발달선별검사를 받아 보세요.</p>
+  </div>
+
+  <div class="view" id="view-vax" data-view="vax" hidden>
+    <div class="vaxsum">
+      <div class="vs-top">
+        <span class="vs-num" id="vaxDone">0<small>/34</small></span>
+        <span class="vs-label">국가예방접종(무료) 기준<br>만 6세까지 34개</span>
+      </div>
+      <div class="bar blue"><i id="vaxBar"></i></div>
+      <div class="vs-legend">
+        <span class="vtag free">무료 · 국가지원</span>
+        <span class="vtag opt">선택 / 자부담</span>
+      </div>
+      <div class="vs-foot">
+        <button class="btn-ghost" type="button" id="vaxSummaryBtn">접종 요약 복사</button>
+        <span style="font-size:10px;color:var(--ink3)">체크와 접종일은 자동 저장돼요</span>
+      </div>
+      <p class="vs-note">질병관리청 예방접종도우미 표준예방접종일정표(2025~2026) 기준이에요. 아이의 접종력·건강 상태에 따라 달라질 수 있으니 예진 때 소아과와 확인해 주세요.</p>
+    </div>
+
+    <section class="vgroup" id="vg-g0" data-key="g0">
+      <div class="vg-head"><h3>출생 직후 ~ 1개월</h3><span class="vg-when">출생 · 생후 4주 이내</span><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/3</span></div>
+      <p class="vg-note">B형간염 1차는 출생 후 12시간 이내가 권장이에요. BCG는 피내용이 무료이고, 경피용은 선택접종(자부담)이에요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-hepb1" data-vid="hepb1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="B형간염 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">B형간염 1차</div>
+            <div class="vsub">출생 직후 12시간 이내 권장</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="B형간염 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-bcg" data-vid="bcg" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="BCG(결핵) 피내용 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">BCG(결핵) 피내용</div>
+            <div class="vsub">생후 4주 이내 · 3개월 이상은 결핵검사(TST) 음성 확인 후 지원</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="BCG(결핵) 피내용 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-hepb2" data-vid="hepb2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="B형간염 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">B형간염 2차</div>
+            <div class="vsub">생후 1개월</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="B형간염 2차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g2" data-key="g2">
+      <div class="vg-head"><h3>2개월</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/5</span></div>
+      <p class="vg-note">DTaP·IPV·Hib·PCV·로타바이러스 1차를 같은 날 함께 맞는 경우가 많아요. 로타 1차는 생후 14주 6일을 넘기면 시작할 수 없어요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-dtap1" data-vid="dtap1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="DTaP 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">DTaP 1차</div>
+            <div class="vsub">디프테리아·파상풍·백일해</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="DTaP 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-ipv1" data-vid="ipv1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폴리오(IPV) 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폴리오(IPV) 1차</div>
+            <div class="vsub">소아마비</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폴리오(IPV) 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-hib1" data-vid="hib1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="Hib 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">Hib 1차</div>
+            <div class="vsub">b형헤모필루스인플루엔자(뇌수막염)</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="Hib 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-pcv1" data-vid="pcv1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폐렴구균(PCV) 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폐렴구균(PCV) 1차</div>
+            <div class="vsub">13가·15가·20가 모두 무료</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폐렴구균(PCV) 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-rv1" data-vid="rv1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="로타바이러스 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">로타바이러스 1차</div>
+            <div class="vsub">로타릭스(1가) 또는 로타텍(5가)</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="로타바이러스 1차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g4" data-key="g4">
+      <div class="vg-head"><h3>4개월</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/5</span></div>
+      <p class="vg-note">1차와 같은 제품으로 맞아요. 로타는 1차에 맞은 백신으로 끝까지 접종해요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-dtap2" data-vid="dtap2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="DTaP 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">DTaP 2차</div>
+            <div class="vsub">디프테리아·파상풍·백일해</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="DTaP 2차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-ipv2" data-vid="ipv2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폴리오(IPV) 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폴리오(IPV) 2차</div>
+            <div class="vsub">소아마비</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폴리오(IPV) 2차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-hib2" data-vid="hib2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="Hib 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">Hib 2차</div>
+            <div class="vsub">b형헤모필루스인플루엔자</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="Hib 2차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-pcv2" data-vid="pcv2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폐렴구균(PCV) 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폐렴구균(PCV) 2차</div>
+            <div class="vsub">폐렴·중이염·수막염</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폐렴구균(PCV) 2차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-rv2" data-vid="rv2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="로타바이러스 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">로타바이러스 2차</div>
+            <div class="vsub">1차와 같은 제품</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="로타바이러스 2차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g6" data-key="g6">
+      <div class="vg-head"><h3>6개월</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/6</span></div>
+      <p class="vg-note">B형간염 3차는 0·1·6개월 일정의 마지막이에요. 로타 3차는 5가 백신(로타텍)만 해당하고, 1가(로타릭스)는 2회로 완료돼요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-dtap3" data-vid="dtap3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="DTaP 3차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">DTaP 3차</div>
+            <div class="vsub">디프테리아·파상풍·백일해</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="DTaP 3차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-ipv3" data-vid="ipv3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폴리오(IPV) 3차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폴리오(IPV) 3차</div>
+            <div class="vsub">소아마비</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폴리오(IPV) 3차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-hib3" data-vid="hib3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="Hib 3차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">Hib 3차</div>
+            <div class="vsub">b형헤모필루스인플루엔자</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="Hib 3차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-pcv3" data-vid="pcv3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폐렴구균(PCV) 3차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폐렴구균(PCV) 3차</div>
+            <div class="vsub">폐렴·중이염·수막염</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폐렴구균(PCV) 3차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-hepb3" data-vid="hepb3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="B형간염 3차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">B형간염 3차</div>
+            <div class="vsub">1·2차와 같은 0·1·6개월 일정</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="B형간염 3차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-rv3" data-vid="rv3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="로타바이러스 3차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">로타바이러스 3차</div>
+            <div class="vsub">5가(로타텍)만 · 1가는 2회로 완료</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="로타바이러스 3차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-gflu" data-key="gflu">
+      <div class="vg-head"><h3>6개월부터 매년</h3><span class="vg-when">매년 가을~겨울</span><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/1</span></div>
+      <p class="vg-note">2025-26절기 무료 대상은 생후 6개월~13세예요. 6개월~9세 미만에서 처음 맞으면 4주 간격 2회, 그 뒤로는 매년 1회예요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-flu" data-vid="flu" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="인플루엔자(독감) 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">인플루엔자(독감)</div>
+            <div class="vsub">생후 6개월부터 매년 · 첫 해는 4주 간격 2회</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="인플루엔자(독감) 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g12" data-key="g12">
+      <div class="vg-head"><h3>12~15개월</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/4</span></div>
+      <p class="vg-note">폐렴구균은 2025년 10월부터 20가(PCV20)도 무료예요. 13가로 시작했으면 20가로 교차접종이 가능하고, 15가로 시작했으면 같은 백신으로 마무리하는 게 권장돼요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-hib4" data-vid="hib4" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="Hib 4차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">Hib 4차</div>
+            <div class="vsub">12~15개월 추가접종</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="Hib 4차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-pcv4" data-vid="pcv4" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폐렴구균(PCV) 4차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폐렴구균(PCV) 4차</div>
+            <div class="vsub">13가·15가·20가</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폐렴구균(PCV) 4차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-mmr1" data-vid="mmr1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="MMR 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">MMR 1차</div>
+            <div class="vsub">홍역·볼거리·풍진</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="MMR 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-var1" data-vid="var1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="수두 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">수두 1차</div>
+            <div class="vsub">12~15개월 1회</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="수두 1차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g1223" data-key="g1223">
+      <div class="vg-head"><h3>12~23개월</h3><span class="vg-when">1차 접종</span><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/2</span></div>
+      <p class="vg-note">일본뇌염은 사백신(총 5회)과 생백신(총 2회) 중 하나를 골라 접종해요. 두 백신의 교차접종은 권장하지 않아요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-hepa1" data-vid="hepa1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="A형간염 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">A형간염 1차</div>
+            <div class="vsub">12~23개월 · 2차는 6~12개월 후</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="A형간염 1차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-je1" data-vid="je1" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="일본뇌염 1차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">일본뇌염 1차</div>
+            <div class="vsub">사백신·생백신 공통</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="일본뇌염 1차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g15" data-key="g15">
+      <div class="vg-head"><h3>15~18개월</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/1</span></div>
+      <p class="vg-note">DTaP 4차는 15~18개월 사이에 맞아요. 18개월에는 구강검진(18~29개월)도 챙길 수 있어요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-dtap4" data-vid="dtap4" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="DTaP 4차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">DTaP 4차</div>
+            <div class="vsub">디프테리아·파상풍·백일해</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="DTaP 4차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g2nd" data-key="g2nd">
+      <div class="vg-head"><h3>2차 · 1차 접종 후</h3><span class="vg-when">A형간염 6~12개월 후 / 일본뇌염 사백신 1개월·생백신 12개월 후</span><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/2</span></div>
+      <p class="vg-note">A형간염 2차는 제조사에 따라 6~18개월 간격이에요. 일본뇌염 2차는 사백신이면 1차 1개월 후, 생백신이면 1차 12개월 후예요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-hepa2" data-vid="hepa2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="A형간염 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">A형간염 2차</div>
+            <div class="vsub">1차 후 6~12개월(제조사에 따라 6~18개월)</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="A형간염 2차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-je2" data-vid="je2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="일본뇌염 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">일본뇌염 2차</div>
+            <div class="vsub">사백신: 1차 1개월 후 / 생백신: 1차 12개월 후</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="일본뇌염 2차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g24" data-key="g24">
+      <div class="vg-head"><h3>24~35개월</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/1</span></div>
+      <p class="vg-note">일본뇌염 3차(사백신)는 2차 접종 11개월 후, 24~35개월에 맞아요. 생백신은 이 시기의 2차로 완료돼요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-je3" data-vid="je3" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="일본뇌염 3차(사백신) 또는 2차(생백신) 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">일본뇌염 3차(사백신) 또는 2차(생백신)</div>
+            <div class="vsub">사백신: 2차 11개월 후 / 생백신: 1차 12개월 후</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="일본뇌염 3차(사백신) 또는 2차(생백신) 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g4y" data-key="g4y">
+      <div class="vg-head"><h3>4~6세</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/3</span></div>
+      <p class="vg-note">4~6세에 DTaP 5차·IPV 4차·MMR 2차를 한꺼번에 챙겨요. 취학 전 접종 확인에도 딱 좋은 시기예요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-dtap5" data-vid="dtap5" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="DTaP 5차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">DTaP 5차</div>
+            <div class="vsub">만 4~6세</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="DTaP 5차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-ipv4" data-vid="ipv4" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="폴리오(IPV) 4차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">폴리오(IPV) 4차</div>
+            <div class="vsub">만 4~6세</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="폴리오(IPV) 4차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-mmr2" data-vid="mmr2" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="MMR 2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">MMR 2차</div>
+            <div class="vsub">만 4~6세</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="MMR 2차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup" id="vg-g6y" data-key="g6y">
+      <div class="vg-head"><h3>6세</h3><span class="vg-now" data-vgnow hidden>지금 시기</span><span class="vg-count" data-vgcount>0/1</span></div>
+      <p class="vg-note">일본뇌염 4차는 만 6세에 맞아요. 초등학교 입학 전 접종 기록을 한 번 정리해 두면 좋아요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-je4" data-vid="je4" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="일본뇌염 4차(사백신) 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">일본뇌염 4차(사백신)</div>
+            <div class="vsub">만 6세</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span><label class="vdate"><span>접종일</span><input type="date" aria-label="일본뇌염 4차(사백신) 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vgroup future" id="vg-g12y" data-key="g12y">
+      <div class="vg-head"><h3>11~12세 이후</h3><span class="vg-when">추가접종 · 지금은 안내만</span><span class="vg-now" data-vgnow hidden>지금 시기</span></div>
+      <p class="vg-note">아직 아이가 어리면 지금은 안내만 보고, 해당 시기가 되면 다시 확인해요. 아래 3개는 완료율에 넣지 않아요.</p>
+      <div class="vlist">
+        <div class="vitem" id="v-tdap6" data-vid="tdap6" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="Tdap 6차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">Tdap 6차</div>
+            <div class="vsub">만 11~12세</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span> <span class="vtag opt">이후 안내</span><label class="vdate"><span>접종일</span><input type="date" aria-label="Tdap 6차 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-je5" data-vid="je5" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="일본뇌염 5차(사백신) 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">일본뇌염 5차(사백신)</div>
+            <div class="vsub">만 12세</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span> <span class="vtag opt">이후 안내</span><label class="vdate"><span>접종일</span><input type="date" aria-label="일본뇌염 5차(사백신) 접종일"></label></div>
+          </div>
+        </div>
+        <div class="vitem" id="v-hpv" data-vid="hpv" data-done="0">
+          <button class="vcheck" type="button" aria-pressed="false" aria-label="HPV 1~2차 접종 완료 체크"></button>
+          <div class="vbody">
+            <div class="vname">HPV 1~2차</div>
+            <div class="vsub">만 12세 여아</div>
+            <span class="vseason" hidden></span>
+            <div class="vmeta"><span class="vtag free">무료</span> <span class="vtag opt">이후 안내</span><label class="vdate"><span>접종일</span><input type="date" aria-label="HPV 1~2차 접종일"></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <details class="care">
+      <summary>접종 전후 주의사항 보기</summary>
+      <div class="care-body">
+        <h5>접종 전</h5>
+        <ul>
+          <li>아이 컨디션이 좋은 날, 가능하면 오전에 맞히고 건강 상태를 잘 아는 보호자가 함께 가요.</li>
+          <li>예방접종수첩과 아이 신분 확인 서류(주민등록등본·건강보험증 등)를 챙겨요.</li>
+          <li>예진표에 최근 열·복용약·알레르기·지난 접종 후 반응을 빠짐없이 적어요.</li>
+        </ul>
+        <h5>접종 후</h5>
+        <ul>
+          <li>접종 기관에서 20~30분 머물며 이상반응이 없는지 살펴본 뒤 귀가해요.</li>
+          <li>그날은 목욕·심한 운동을 피하고, 접종 부위를 문지르지 않아요.</li>
+          <li>미열·접종 부위 붓기는 흔한 반응이에요. 고열이 계속되거나 숨쉬기 힘들면 바로 진료를 받아요.</li>
+          <li>이상반응이 의심되면 질병관리청 콜센터 1339로 문의할 수 있어요.</li>
+        </ul>
+        <p>같은 날 여러 백신을 맞아도 괜찮아요(접종 부위를 나눠 접종). 지연된 접종은 처음부터 다시 하지 않아도 되지만, 횟수·간격이 달라질 수 있어 소아과와 상의해요.</p>
+      </div>
+    </details>
+    <div class="official">
+      <a href="https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1" target="_blank" rel="noopener">질병관리청 표준예방접종일정표 <span>nip.kdca.go.kr ↗</span></a>
+      <a href="https://nip.kdca.go.kr/irhp/mngm/goVcntMngm.do?menuCd=322&menuLv=3" target="_blank" rel="noopener">출생일로 우리 아이 접종일정 확인 <span>nip.kdca.go.kr ↗</span></a>
+    </div>
+    <p class="srcnote">출처 · 질병관리청 예방접종도우미(nip.kdca.go.kr) 국가예방접종사업 안내 · 표준예방접종일정표(2025) · 2025-26절기 인플루엔자 국가예방접종 안내. 폐렴구균 PCV20은 2025년 10월 1일부터 무료 지원돼요. BCG 경피용, 일본뇌염 생백신 중 이모젭, HPV 9가는 국가지원 대상이 아니에요.</p>
+  </div>
+
+  <div class="view" id="view-growth" data-view="growth" hidden>
+    <div class="gcard">
+      <h2>📏 성장기록</h2>
+      <p class="gintro">검진 때 받은 키·몸무게를 그대로 적어 두면 다음 검진 때 비교하기 쉬워요. 옷·신발 사이즈는 다음에 살 때도 도움이 돼요.</p>
+      <form id="gForm" novalidate>
+        <div class="fields">
+          <div class="frow">
+            <label class="field"><span>기록 날짜</span><input type="date" id="gDate"></label>
+            <p class="agehint" id="gAgeHint"></p>
+          </div>
+          <div class="frow two">
+            <label class="field"><span>키 (cm)</span><input type="number" inputmode="decimal" step="0.1" min="30" max="200" id="gHeight" placeholder="예: 92.3"></label>
+            <label class="field"><span>몸무게 (kg)</span><input type="number" inputmode="decimal" step="0.1" min="1" max="60" id="gWeight" placeholder="예: 13.1"></label>
+          </div>
+          <div class="frow two">
+            <label class="field"><span>옷 사이즈</span><input type="text" id="gClothes" placeholder="예: 100호" maxlength="20" autocomplete="off"></label>
+            <label class="field"><span>신발 사이즈 (mm)</span><input type="number" inputmode="numeric" step="5" min="80" max="250" id="gShoes" placeholder="예: 140"></label>
+          </div>
+          <label class="field"><span>요즘 관심사 · 좋아하는 것</span><input type="text" id="gInterest" placeholder="예: 공룡, 바나나, 트럭 놀이" maxlength="60" autocomplete="off"></label>
+          <label class="field"><span>한 줄 육아 메모 <em>선택</em></span><textarea id="gMemo" rows="2" maxlength="200" placeholder="예: 계단 오를 때 아직 한 발만 써요"></textarea></label>
+        </div>
+        <div class="factions">
+          <button class="btn-main clay" type="submit" id="gSaveBtn">기록 저장</button>
+          <button class="btn-ghost" type="button" id="gCancelBtn" hidden>수정 취소</button>
+        </div>
+        <p class="formerr" id="gErr" hidden></p>
+      </form>
+    </div>
+
+    <div class="gempty" id="gEmpty">
+      <div class="ge-icon" aria-hidden="true">🌱</div>
+      <h3>첫 성장 기록을 남겨 보세요</h3>
+      <p>위에 키·몸무게를 적고 저장하면 여기에 육아수첩 카드가 쌓여요. 기록이 2개 이상 모이면 키와 몸무게 변화가 그래프로 보여요.</p>
+      <ul>
+        <li>키·몸무게는 영유아 검진 때 받은 수치를 그대로 적으면 돼요.</li>
+        <li>옷·신발 사이즈는 비워 두어도 괜찮아요.</li>
+        <li>요즘 관심사는 나중에 콘텐츠나 장난감 고를 때도 도움이 돼요.</li>
+      </ul>
+      <button type="button" id="gEmptyBtn">첫 기록 남기기</button>
+    </div>
+
+    <div class="gsum" id="gSummary" hidden>
+      <div class="gsum-top">
+        <h3>가장 최근 기록</h3>
+        <span class="gsum-date" id="gSumDate"></span>
+      </div>
+      <div class="gbadges" id="gBadges"></div>
+      <div class="charts" id="gCharts"></div>
+    </div>
+
+    <div class="ghead" id="gListHead" hidden>
+      <h3>기록 모아보기</h3>
+      <span class="gcount" id="gCount"></span>
+    </div>
+    <div id="gList"></div>
+    <div class="gactions" id="gActions" hidden>
+      <button class="btn-ghost" type="button" id="gCopyBtn">성장기록 전체 요약 복사</button>
+    </div>
+  </div>
+
+  <p class="footer-note">
+    <a class="fbrand" href="https://link.inpock.co.kr/twoai" target="_blank" rel="noopener">@twoai_mom · 투아이맘 자료 모음 ↗</a>
+    <br>발달 · CDC Learn the Signs. Act Early. (2022 개정) / 영유아 건강검진 · 국민건강보험공단
+    <br>예방접종 · 질병관리청 예방접종도우미 표준예방접종일정표
+    <br>🔒 모든 기록은 내 브라우저(localStorage)에만 저장되고 서버로 전송되지 않아요.
+    <br><span class="fsep">made by @twoai_mom · 무료로 나눠 쓰는 육아수첩</span>
+  </p>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h3 id="sheetTitle">체크 결과 요약</h3>
+      <button class="xbtn" type="button" id="sheetX" aria-label="닫기">✕</button>
+    </div>
+    <pre class="summary" id="summary" tabindex="0"></pre>
+    <p class="tip">복사가 안 되면 글을 길게 눌러 전체 선택한 뒤 복사해 주세요.</p>
+    <div class="sheet-actions">
+      <button type="button" id="copyBtn">복사하기</button>
+      <button type="button" id="closeBtn">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="sheet" id="shareSheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-label="공유하기">
+    <div class="sheet-head">
+      <h3>공유하기</h3>
+      <button class="xbtn" type="button" id="shareX" aria-label="닫기">✕</button>
+    </div>
+    <p class="tip" style="margin-top:0">링크를 복사해서 붙여넣어 주세요.</p>
+    <input class="shareurl" id="shareUrl" readonly>
+    <div class="sheet-actions">
+      <button type="button" id="shareCopy">링크 복사</button>
+      <button type="button" id="shareClose">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var STAGES = [{"key": "2m", "label": "2개월", "months": 2, "check": ["1차 완료 · 2차 예정", "1차 생후 14~35일 / 2차 생후 4~6개월", "문진·진찰 · 신체계측 · 건강교육", "1차에서 체중·키·머리둘레와 수유·수면을 확인했어요. 2차(4~6개월)부터는 발달선별검사 상담이 더해집니다."]}, {"key": "4m", "label": "4개월", "months": 4, "check": ["2차", "생후 4~6개월", "문진·진찰 · 신체계측 · 건강교육", "목 가누기와 소리 반응을 확인해요. DTP·폴리오·폐렴구균 등 이 시기 예방접종 일정도 함께 챙기세요."]}, {"key": "6m", "label": "6개월", "months": 6, "check": ["2차 마지막 구간 · 3차 예정", "2차 생후 4~6개월 / 3차 생후 9~12개월", "문진·진찰 · 신체계측 · 건강교육", "뒤집기와 옹알이를 확인해요. 3차(9~12개월)부터 발달선별검사와 상담이 시작됩니다."]}, {"key": "9m", "label": "9개월", "months": 9, "check": ["3차", "생후 9~12개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "앉기, 이름 반응, 손가락으로 집기를 확인해요. 발달선별검사 결과는 검진기관에서 함께 상담해 줍니다."]}, {"key": "12m", "label": "12개월", "months": 12, "check": ["3차 마지막 구간 · 4차 예정", "3차 생후 9~12개월 / 4차 생후 18~24개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "잡고 서기·걷기 시작과 첫 단어를 확인해요. MMR·수두 등 12~15개월 예방접종도 확인하세요."]}, {"key": "15m", "label": "15개월", "months": 15, "check": ["4차 예정", "생후 18~24개월 · 구강검진 18~29개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "혼자 걷기와 첫 단어 수를 확인해요. 4차 검진 때 구강검진도 함께 받을 수 있어요."]}, {"key": "18m", "label": "18개월", "months": 18, "check": ["4차", "생후 18~24개월 · 구강검진 18~29개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "걷기, 가리키기, 세 단어를 확인해요. 자폐 스펙트럼 선별(M-CHAT)을 함께 하는 기관도 많습니다."]}, {"key": "24m", "label": "24개월", "months": 24, "check": ["4차 마지막 구간 · 5차 예정", "4차 생후 18~24개월 / 5차 생후 30~36개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "두 단어 조합과 뛰기를 확인해요. 5차(30~36개월) 검진표가 오면 미루지 말고 예약하세요."]}, {"key": "30m", "label": "30개월", "months": 30, "check": ["5차", "생후 30~36개월 · 구강검진 30~41개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "두 단어 이상 문장, 두 단계 지시, 뛰기·계단을 확인해요. 대소변 가리기 준비도 함께 상담해 보세요."]}, {"key": "36m", "label": "3세", "months": 36, "check": ["5차 지난 구간 · 6차 예정", "5차 생후 30~36개월 / 6차 생후 42~48개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "질문하기와 또래 놀이를 확인해요. 6차(42~48개월)에는 귓속말검사가 들어갑니다."]}, {"key": "48m", "label": "4세", "months": 48, "check": ["6차", "생후 42~48개월 · 구강검진 42~53개월", "문진·진찰(귓속말검사) · 신체계측 · 발달선별검사 및 상담 · 건강교육", "네 단어 문장, 역할놀이, 한 발 뛰기를 확인해요. 귓속말검사로 청력을 함께 봅니다."]}, {"key": "60m", "label": "5세", "months": 60, "check": ["7차", "생후 54~60개월 · 구강검진 54~65개월", "문진·진찰 · 신체계측 · 발달선별검사 및 상담 · 건강교육", "이야기하기, 10까지 세기, 단추 잠그기를 확인해요. 취학 전 준비 검진으로도 활용됩니다."]}];
+  var VACC = [{"id": "hepb1", "name": "B형간염 1차", "group": "g0", "free": 1, "seasonal": 0, "counted": 1}, {"id": "bcg", "name": "BCG(결핵) 피내용", "group": "g0", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hepb2", "name": "B형간염 2차", "group": "g0", "free": 1, "seasonal": 0, "counted": 1}, {"id": "dtap1", "name": "DTaP 1차", "group": "g2", "free": 1, "seasonal": 0, "counted": 1}, {"id": "ipv1", "name": "폴리오(IPV) 1차", "group": "g2", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hib1", "name": "Hib 1차", "group": "g2", "free": 1, "seasonal": 0, "counted": 1}, {"id": "pcv1", "name": "폐렴구균(PCV) 1차", "group": "g2", "free": 1, "seasonal": 0, "counted": 1}, {"id": "rv1", "name": "로타바이러스 1차", "group": "g2", "free": 1, "seasonal": 0, "counted": 1}, {"id": "dtap2", "name": "DTaP 2차", "group": "g4", "free": 1, "seasonal": 0, "counted": 1}, {"id": "ipv2", "name": "폴리오(IPV) 2차", "group": "g4", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hib2", "name": "Hib 2차", "group": "g4", "free": 1, "seasonal": 0, "counted": 1}, {"id": "pcv2", "name": "폐렴구균(PCV) 2차", "group": "g4", "free": 1, "seasonal": 0, "counted": 1}, {"id": "rv2", "name": "로타바이러스 2차", "group": "g4", "free": 1, "seasonal": 0, "counted": 1}, {"id": "dtap3", "name": "DTaP 3차", "group": "g6", "free": 1, "seasonal": 0, "counted": 1}, {"id": "ipv3", "name": "폴리오(IPV) 3차", "group": "g6", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hib3", "name": "Hib 3차", "group": "g6", "free": 1, "seasonal": 0, "counted": 1}, {"id": "pcv3", "name": "폐렴구균(PCV) 3차", "group": "g6", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hepb3", "name": "B형간염 3차", "group": "g6", "free": 1, "seasonal": 0, "counted": 1}, {"id": "rv3", "name": "로타바이러스 3차", "group": "g6", "free": 1, "seasonal": 0, "counted": 1}, {"id": "flu", "name": "인플루엔자(독감)", "group": "gflu", "free": 1, "seasonal": 1, "counted": 1}, {"id": "hib4", "name": "Hib 4차", "group": "g12", "free": 1, "seasonal": 0, "counted": 1}, {"id": "pcv4", "name": "폐렴구균(PCV) 4차", "group": "g12", "free": 1, "seasonal": 0, "counted": 1}, {"id": "mmr1", "name": "MMR 1차", "group": "g12", "free": 1, "seasonal": 0, "counted": 1}, {"id": "var1", "name": "수두 1차", "group": "g12", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hepa1", "name": "A형간염 1차", "group": "g1223", "free": 1, "seasonal": 0, "counted": 1}, {"id": "je1", "name": "일본뇌염 1차", "group": "g1223", "free": 1, "seasonal": 0, "counted": 1}, {"id": "dtap4", "name": "DTaP 4차", "group": "g15", "free": 1, "seasonal": 0, "counted": 1}, {"id": "hepa2", "name": "A형간염 2차", "group": "g2nd", "free": 1, "seasonal": 0, "counted": 1}, {"id": "je2", "name": "일본뇌염 2차", "group": "g2nd", "free": 1, "seasonal": 0, "counted": 1}, {"id": "je3", "name": "일본뇌염 3차(사백신) 또는 2차(생백신)", "group": "g24", "free": 1, "seasonal": 0, "counted": 1}, {"id": "dtap5", "name": "DTaP 5차", "group": "g4y", "free": 1, "seasonal": 0, "counted": 1}, {"id": "ipv4", "name": "폴리오(IPV) 4차", "group": "g4y", "free": 1, "seasonal": 0, "counted": 1}, {"id": "mmr2", "name": "MMR 2차", "group": "g4y", "free": 1, "seasonal": 0, "counted": 1}, {"id": "je4", "name": "일본뇌염 4차(사백신)", "group": "g6y", "free": 1, "seasonal": 0, "counted": 1}, {"id": "tdap6", "name": "Tdap 6차", "group": "g12y", "free": 1, "seasonal": 0, "counted": 0}, {"id": "je5", "name": "일본뇌염 5차(사백신)", "group": "g12y", "free": 1, "seasonal": 0, "counted": 0}, {"id": "hpv", "name": "HPV 1~2차", "group": "g12y", "free": 1, "seasonal": 0, "counted": 0}];
+  var VGROUPS = [{"key": "g0", "title": "출생 직후 ~ 1개월", "counted": 1, "rng": [0, 1], "items": ["hepb1", "bcg", "hepb2"]}, {"key": "g2", "title": "2개월", "counted": 1, "rng": [2, 3], "items": ["dtap1", "ipv1", "hib1", "pcv1", "rv1"]}, {"key": "g4", "title": "4개월", "counted": 1, "rng": [4, 5], "items": ["dtap2", "ipv2", "hib2", "pcv2", "rv2"]}, {"key": "g6", "title": "6개월", "counted": 1, "rng": [6, 8], "items": ["dtap3", "ipv3", "hib3", "pcv3", "hepb3", "rv3"]}, {"key": "gflu", "title": "6개월부터 매년", "counted": 1, "rng": [6, 155], "items": ["flu"]}, {"key": "g12", "title": "12~15개월", "counted": 1, "rng": [12, 15], "items": ["hib4", "pcv4", "mmr1", "var1"]}, {"key": "g1223", "title": "12~23개월", "counted": 1, "rng": [12, 23], "items": ["hepa1", "je1"]}, {"key": "g15", "title": "15~18개월", "counted": 1, "rng": [15, 18], "items": ["dtap4"]}, {"key": "g2nd", "title": "2차 · 1차 접종 후", "counted": 1, "rng": [13, 23], "items": ["hepa2", "je2"]}, {"key": "g24", "title": "24~35개월", "counted": 1, "rng": [24, 35], "items": ["je3"]}, {"key": "g4y", "title": "4~6세", "counted": 1, "rng": [48, 71], "items": ["dtap5", "ipv4", "mmr2"]}, {"key": "g6y", "title": "6세", "counted": 1, "rng": [72, 83], "items": ["je4"]}, {"key": "g12y", "title": "11~12세 이후", "counted": 0, "rng": [132, 155], "items": ["tdap6", "je5", "hpv"]}];
+  var TOTALM = 159;
+  var DEFAULT_STAGE = "2m";
+  var P = "twoaidev.";
+  var DAY = 86400000;
+  var DOMS = [["social","💛","사회성·정서"],["lang","💬","언어·의사소통"],["cog","🧠","인지"],["move","🏃","대근육·소근육"]];
+  var APP_URL = "https://hellobaniel-boop.github.io/baby-dev-checklist/";
+
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+  function LSget(k,d){ try{ var v=localStorage.getItem(P+k); return v==null?d:JSON.parse(v); }catch(e){ return d; } }
+  function LSset(k,v){ try{ localStorage.setItem(P+k, JSON.stringify(v)); }catch(e){} }
+  function LSdel(k){ try{ localStorage.removeItem(P+k); }catch(e){} }
+  function SSget(k,d){ try{ var v=sessionStorage.getItem(P+k); return v==null?d:v; }catch(e){ return d; } }
+  function SSset(k,v){ try{ sessionStorage.setItem(P+k,v); }catch(e){} }
+
+  var toastT=null;
+  function toast(msg){
+    var t=$("#toast"); if(!t) return;
+    t.textContent=msg; t.classList.add("show");
+    clearTimeout(toastT); toastT=setTimeout(function(){ t.classList.remove("show"); },2600);
+  }
+
+  /* ── dates & age ── */
+  function pad(n){ return n<10 ? "0"+n : ""+n; }
+  function parseISO(s){
+    if(!s) return null; var p=String(s).split("-"); if(p.length!==3) return null;
+    var d=new Date(+p[0], +p[1]-1, +p[2]); return isNaN(d.getTime()) ? null : d;
+  }
+  function iso(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
+  function todayISO(){ return iso(new Date()); }
+  function fmtISO(s){ var d=parseISO(s); return d ? d.getFullYear()+"."+pad(d.getMonth()+1)+"."+pad(d.getDate()) : (s||""); }
+  function daysInMonth(y,m){ return new Date(y, m+1, 0).getDate(); }
+  function ageAt(birthISO, atDate){
+    var b=parseISO(birthISO); if(!b) return null;
+    var t=atDate ? new Date(atDate.getTime()) : new Date();
+    t=new Date(t.getFullYear(), t.getMonth(), t.getDate());
+    if(t<b) return {months:0, days:0, totalDays:0};
+    var months=(t.getFullYear()-b.getFullYear())*12 + (t.getMonth()-b.getMonth());
+    if(t.getDate()<b.getDate()) months--;
+    if(months<0) months=0;
+    var ay=b.getFullYear()+Math.floor((b.getMonth()+months)/12);
+    var am=(b.getMonth()+months)%12;
+    var ad=Math.min(b.getDate(), daysInMonth(ay,am));
+    var anchor=new Date(ay,am,ad);
+    var days=Math.max(0, Math.round((t-anchor)/DAY));
+    var totalDays=Math.max(0, Math.round((t-b)/DAY));
+    return {months:months, days:days, totalDays:totalDays};
+  }
+  function ageShort(a){
+    if(!a) return "";
+    if(a.months<36) return a.months+"개월";
+    var y=Math.floor(a.months/12), r=a.months%12;
+    return y+"세"+(r ? " "+r+"개월" : "");
+  }
+  function ageFull(a){
+    if(!a) return "";
+    return ageShort(a)+" · 생후 "+a.totalDays.toLocaleString()+"일";
+  }
+
+  /* ── state ── */
+  var birth = LSget("birth","") || "";
+  function stageForMonths(m){
+    var k=DEFAULT_STAGE;
+    STAGES.forEach(function(s){ if(m>=s.months) k=s.key; });
+    return k;
+  }
+  function currentStageKey(){
+    if(!birth) return DEFAULT_STAGE;
+    var a=ageAt(birth); return stageForMonths(a ? a.months : 0);
+  }
+
+  var mode = SSget("mode","dev");
+  if(["dev","vax","growth"].indexOf(mode)<0) mode="dev";
+
+  /* ── dev: checks ── */
+  var STAGEMAP={}; STAGES.forEach(function(s){ STAGEMAP[s.key]=s; });
+  function checkKey(stage,d,i){ return "check."+stage+"."+d+"."+i; }
+  function isChecked(stage,d,i){ return LSget(checkKey(stage,d,i),0)===1; }
+  function lsToggleCheck(stage,d,i,on){ if(on) LSset(checkKey(stage,d,i),1); else LSdel(checkKey(stage,d,i)); }
+
+  function refreshTab(stage){
+    var total=0, done=0;
+    var panelEl=$("#p-"+stage);
+    if(panelEl) total=+panelEl.dataset.total||0;
+    DOMS.forEach(function(dm){
+      var items=$$('.ms[data-stage="'+stage+'"][data-d="'+dm[0]+'"]');
+      var c=items.filter(function(b){ return b.getAttribute("aria-pressed")==="true"; }).length;
+      done+=c;
+      var badge=$('[data-count="'+dm[0]+'"]', panelEl);
+      if(badge) badge.textContent=c+"/"+items.length;
+    });
+    var pct=total ? Math.round(done*100/total) : 0;
+    var bar=$("[data-bar]", panelEl), dn=$("[data-done]", panelEl), pc=$("[data-pct]", panelEl);
+    if(bar) bar.style.width=pct+"%";
+    if(dn) dn.textContent=done;
+    if(pc) pc.textContent=pct+"%";
+    var ds=$("[data-domsum]", panelEl);
+    if(ds){
+      ds.innerHTML=DOMS.map(function(dm){
+        var items=$$('.ms[data-stage="'+stage+'"][data-d="'+dm[0]+'"]');
+        var c=items.filter(function(b){ return b.getAttribute("aria-pressed")==="true"; }).length;
+        return '<span class="dsum">'+dm[1]+' <b>'+c+'</b>/'+items.length+'</span>';
+      }).join("");
+    }
+    var tabc=$('[data-tabcount="'+stage+'"]');
+    if(tabc) tabc.textContent=done+"/"+total;
+  }
+  function applyChecks(){
+    $$(".ms").forEach(function(b){
+      b.setAttribute("aria-pressed", isChecked(b.dataset.stage,b.dataset.d,b.dataset.i) ? "true":"false");
+    });
+    STAGES.forEach(function(s){ refreshTab(s.key); });
+  }
+
+  var current = SSget("stage","");
+  if(!STAGEMAP[current]) current = currentStageKey();
+  function setStage(key){
+    if(!STAGEMAP[key]) return;
+    current=key; SSset("stage",key);
+    $$(".panel").forEach(function(p){ p.hidden = (p.dataset.stage!==key); });
+    $$(".stage-tab").forEach(function(b){
+      var on=b.dataset.s===key; b.classList.toggle("on",on); b.setAttribute("aria-selected", on?"true":"false");
+    });
+    var tab=$('.stage-tab[data-s="'+key+'"]');
+    if(tab && tab.scrollIntoView){ try{ tab.scrollIntoView({block:"nearest",inline:"center"}); }catch(e){} }
+  }
+
+  /* ── vax state ── */
+  var VMAP={}; VACC.forEach(function(v){ VMAP[v.id]=v; });
+  var vax = LSget("vax",{}) || {};
+  function curSeason(){
+    var d=new Date(), y=d.getFullYear(), m=d.getMonth()+1;
+    return (m>=9) ? (y+"-"+String(y+1).slice(2)) : ((y-1)+"-"+String(y).slice(2));
+  }
+  function vDone(id){
+    var v=vax[id], meta=VMAP[id];
+    if(!v || !v.done) return false;
+    if(meta && meta.seasonal) return v.season===curSeason();
+    return true;
+  }
+  var VAX_TOTAL = VACC.filter(function(v){ return v.counted; }).length;
+
+  function renderVax(){
+    var done=0;
+    $$(".vitem").forEach(function(row){
+      var id=row.dataset.vid, meta=VMAP[id], eff=vDone(id);
+      row.setAttribute("data-done", eff ? "1":"0");
+      var btn=$(".vcheck",row);
+      if(btn) btn.setAttribute("aria-pressed", eff ? "true":"false");
+      var inp=$("input[type=date]",row);
+      if(inp && document.activeElement!==inp) inp.value=(vax[id] && vax[id].date) || "";
+      var st=$(".vseason",row);
+      if(st){
+        if(!eff && vax[id] && vax[id].season && vax[id].season!==curSeason()){
+          st.textContent="지난 절기("+vax[id].season+") 접종 기록";
+          st.hidden=false;
+        } else st.hidden=true;
+      }
+      if(meta && meta.counted && eff) done++;
+    });
+    var nowMonths = birth ? ageAt(birth).months : null;
+    VGROUPS.forEach(function(g){
+      var box=$("#vg-"+g.key); if(!box) return;
+      var nowEl=$("[data-vgnow]",box);
+      if(nowEl){
+        var inNow = nowMonths!=null && g.rng && nowMonths>=g.rng[0] && nowMonths<=g.rng[1];
+        nowEl.hidden = !inNow;
+      }
+      var c=0, t=0;
+      g.items.forEach(function(id){
+        if(!VMAP[id] || !VMAP[id].counted) return;
+        t++; if(vDone(id)) c++;
+      });
+      var el=$("[data-vgcount]",box);
+      if(el){ if(t) el.textContent=c+"/"+t; else el.hidden=true; }
+    });
+    var vd=$("#vaxDone"); if(vd) vd.innerHTML=done+"<small>/"+VAX_TOTAL+"</small>";
+    var bar=$("#vaxBar"); if(bar) bar.style.width=(VAX_TOTAL ? Math.round(done*100/VAX_TOTAL):0)+"%";
+    renderStageVax();
+  }
+
+  function renderStageVax(){
+    $$("[data-vaxstage]").forEach(function(box){
+      var ids=(box.dataset.vaxstage||"").split(",").filter(Boolean);
+      var done=ids.filter(vDone).length;
+      var c=$("[data-vaxcount]",box);
+      if(c){ if(ids.length) c.textContent=done+"/"+ids.length; else c.hidden=true; }
+      $$("[data-jump-vid]",box).forEach(function(ch){
+        ch.classList.toggle("done", vDone(ch.dataset.jumpVid));
+      });
+    });
+  }
+
+  function flash(el){
+    if(!el) return;
+    el.classList.remove("flash");
+    void el.offsetWidth;
+    el.classList.add("flash");
+    setTimeout(function(){ el.classList.remove("flash"); }, 1700);
+  }
+
+  /* ── mode ── */
+  function setMode(m, keepScroll){
+    if(["dev","vax","growth"].indexOf(m)<0) return;
+    mode=m; SSset("mode",m);
+    $$(".mode-tab").forEach(function(b){
+      var on=b.dataset.mode===m; b.classList.toggle("on",on); b.setAttribute("aria-selected", on?"true":"false");
+    });
+    $$(".view").forEach(function(v){ v.hidden = v.dataset.view!==m; });
+    var sb=$("#stagebar"); if(sb) sb.hidden = (m!=="dev");
+    if(m==="growth") renderGrowth();
+    if(m==="vax") renderVax();
+    if(!keepScroll) window.scrollTo({top:0,behavior:"smooth"});
+  }
+
+  /* ── memo ── */
+  var memoTimers={};
+  $$("textarea[data-memo]").forEach(function(ta){
+    var stage=ta.dataset.memo;
+    var saved=LSget("memo."+stage,"");
+    if(saved) ta.value=saved;
+    ta.addEventListener("input", function(){
+      var state=$('[data-memostate]', ta.closest(".memo"));
+      if(state) state.textContent="저장 중…";
+      clearTimeout(memoTimers[stage]);
+      memoTimers[stage]=setTimeout(function(){
+        if(ta.value.trim()) LSset("memo."+stage, ta.value); else LSdel("memo."+stage);
+        if(state) state.textContent="저장했어요 ✓";
+      },450);
+    });
+  });
+
+  /* ── reset dev stage ── */
+  var resetArm=null;
+  document.addEventListener("click", function(e){
+    var b=e.target.closest("[data-reset]"); if(!b) return;
+    if(resetArm!==b){
+      resetArm=b; var old=b.textContent;
+      b.textContent="한 번 더 누르면 지워요";
+      clearTimeout(b._t);
+      b._t=setTimeout(function(){ b.textContent=old; if(resetArm===b) resetArm=null; },3000);
+      return;
+    }
+    var stage=b.dataset.reset;
+    $$('.ms[data-stage="'+stage+'"]').forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+    LSdel("memo."+stage);
+    var ta=$('textarea[data-memo="'+stage+'"]'); if(ta) ta.value="";
+    resetArm=null; b.textContent="이 단계 체크 지우기";
+    refreshTab(stage);
+    toast("이 단계 체크를 지웠어요");
+  });
+
+  /* ── global clicks: modes, stages, ms, jumps ── */
+  document.addEventListener("click", function(e){
+    var mt=e.target.closest(".mode-tab");
+    if(mt){ setMode(mt.dataset.mode); return; }
+    var st=e.target.closest(".stage-tab");
+    if(st){ setStage(st.dataset.s); return; }
+    var ms=e.target.closest(".ms");
+    if(ms){
+      var on=ms.getAttribute("aria-pressed")==="true";
+      lsToggleCheck(ms.dataset.stage, ms.dataset.d, ms.dataset.i, !on);
+      ms.setAttribute("aria-pressed", !on ? "true":"false");
+      refreshTab(ms.dataset.stage);
+      return;
+    }
+    var jv=e.target.closest("[data-jump-vid]");
+    if(jv){
+      setMode("vax", true);
+      var row=$("#v-"+jv.dataset.jumpVid);
+      if(row){
+        window.scrollTo({top:0});
+        row.scrollIntoView({block:"center",behavior:"auto"});
+        flash(row);
+      }
+      return;
+    }
+    var jg=e.target.closest("[data-jump-group]");
+    if(jg){
+      setMode("vax", true);
+      var box=$("#vg-"+jg.dataset.jumpGroup);
+      if(box){
+        window.scrollTo({top:0});
+        box.scrollIntoView({block:"start",behavior:"auto"});
+        flash(box);
+      }
+      return;
+    }
+  });
+
+  /* ── vax item interactions ── */
+  document.addEventListener("click", function(e){
+    var btn=e.target.closest(".vcheck"); if(!btn) return;
+    var row=btn.closest(".vitem"); if(!row) return;
+    var id=row.dataset.vid, meta=VMAP[id]||{}, eff=vDone(id), old=vax[id]||{};
+    if(eff){
+      if(meta.seasonal) vax[id]={done:0, date:old.date||"", season:old.season||""};
+      else { delete vax[id]; }
+    } else {
+      vax[id]={done:1, date:old.date||""};
+      if(meta.seasonal) vax[id].season=curSeason();
+    }
+    LSset("vax", vax);
+    renderVax();
+    if(!eff) toast(meta.seasonal ? "이번 절기 접종을 체크했어요" : "접종 완료로 체크했어요");
+  });
+  document.addEventListener("change", function(e){
+    var inp=e.target.closest(".vitem input[type=date]"); if(!inp) return;
+    var row=inp.closest(".vitem"), id=row.dataset.vid, meta=VMAP[id]||{};
+    var old=vax[id]||{};
+    if(inp.value){
+      vax[id]={done: old.done||1, date:inp.value};
+      if(meta.seasonal) vax[id].season = old.season || curSeason();
+    } else {
+      if(old.done) vax[id]={done:old.done, date:"", season:old.season};
+      else delete vax[id];
+    }
+    LSset("vax", vax);
+    renderVax();
+  });
+
+  /* ── summary sheet ── */
+  var summaryMode = "dev";
+  function todayLabel(){
+    var d=new Date(), w=["일","월","화","수","목","금","토"][d.getDay()];
+    return d.getFullYear()+"."+(d.getMonth()+1)+"."+d.getDate()+"("+w+")";
+  }
+  function buildDevSummary(stage){
+    var s=STAGEMAP[stage], lines=[];
+    lines.push("👶 투아이 아기 발달 체크 · "+s.label);
+    lines.push(todayLabel()+" 기준 · CDC 2022 (또래 75% 기준)");
+    if(birth){
+      lines.push("우리 아기 "+fmtISO(birth)+"생 · 지금 "+ageShort(ageAt(birth)));
+    }
+    lines.push("✓ 하는 편 / □ 아직");
+    lines.push("");
+    var totalDone=0, totalAll=0;
+    DOMS.forEach(function(dm){
+      var items=$$('.ms[data-stage="'+stage+'"][data-d="'+dm[0]+'"]');
+      var done=[], notYet=[];
+      items.forEach(function(b){
+        (b.getAttribute("aria-pressed")==="true" ? done : notYet).push(b.querySelector(".txt").textContent);
+      });
+      totalDone+=done.length; totalAll+=items.length;
+      lines.push("["+dm[1]+" "+dm[2]+"] "+done.length+"/"+items.length);
+      done.forEach(function(t){ lines.push("  ✓ "+t); });
+      notYet.forEach(function(t){ lines.push("  □ "+t); });
+      lines.push("");
+    });
+    lines.push("진행률 "+totalDone+"/"+totalAll+" ("+Math.round(totalDone*100/totalAll)+"%)");
+    var memo=($('textarea[data-memo="'+stage+'"]')||{}).value||"";
+    lines.push("");
+    lines.push("📝 메모: "+(memo.trim()?memo.trim():"(없음)"));
+    lines.push("");
+    lines.push("🏷 건강검진 "+s.check[0]+" · "+s.check[1]);
+    lines.push("※ 체크는 진단이 아니에요. 걱정되는 항목이 있으면 소아과에서 발달선별검사를 받아 보세요.");
+    return lines.join("\n");
+  }
+  function buildVaxSummary(){
+    var lines=[], done=0;
+    VACC.forEach(function(v){ if(v.counted && vDone(v.id)) done++; });
+    lines.push("💉 투아이 예방접종 체크");
+    lines.push(todayLabel()+" 기준 · 질병관리청 표준예방접종일정표");
+    if(birth){ var a=ageAt(birth); lines.push("우리 아기 "+fmtISO(birth)+"생 · "+ageShort(a)); }
+    lines.push("국가예방접종(무료) "+done+"/"+VAX_TOTAL+" 완료");
+    lines.push("");
+    VGROUPS.forEach(function(g){
+      var rows=[];
+      g.items.forEach(function(id){
+        var m=VMAP[id]; if(!m) return;
+        var v=vax[id]||{};
+        var eff=vDone(id);
+        var mark=eff ? "✓" : "□";
+        var tail=v.date ? " ("+fmtISO(v.date)+")" : "";
+        var tag=m.free ? "" : " [선택·자부담]";
+        if(!m.counted) tag += " [이후 안내]";
+        rows.push("  "+mark+" "+m.name+tail+tag);
+      });
+      if(rows.length){
+        lines.push("["+g.title+"]");
+        lines = lines.concat(rows);
+        lines.push("");
+      }
+    });
+    lines.push("※ 접종일은 참고용이에요. 아이 접종력에 따라 일정이 달라질 수 있으니 소아과와 확인해 주세요.");
+    return lines.join("\n");
+  }
+  function openSheet(m){
+    summaryMode=m;
+    var title = m==="vax" ? "접종 체크 요약" : m==="growth" ? "성장기록 요약" : "체크 결과 요약";
+    $("#sheetTitle").textContent=title;
+    $("#summary").textContent = m==="vax" ? buildVaxSummary() : m==="growth" ? buildGrowthSummary() : buildDevSummary(current);
+    $("#sheet").hidden=false;
+  }
+  function selectSummary(){
+    var el=$("#summary"); if(!el) return;
+    try{
+      var r=document.createRange(); r.selectNodeContents(el);
+      var sel=window.getSelection(); if(sel){ sel.removeAllRanges(); sel.addRange(r); }
+    }catch(e){}
+  }
+  function copyText(text, okMsg, fallbackEl){
+    var done=function(){ if(okMsg) toast(okMsg); };
+    var fallback=function(){
+      selectSummary();
+      toast("전체 선택했어요 — 길게 눌러 복사해 주세요");
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
+  }
+
+  document.addEventListener("click", function(e){
+    if(e.target.closest("[data-summary]")){ openSheet("dev"); return; }
+    if(e.target.closest("#copyBtn")){
+      copyText($("#summary").textContent, "복사했어요");
+      return;
+    }
+    if(e.target.closest("#closeBtn") || e.target.closest("#sheetX")){ $("#sheet").hidden=true; return; }
+    if(e.target.id==="sheet"){ $("#sheet").hidden=true; return; }
+    if(e.target.closest("#vaxSummaryBtn")){ openSheet("vax"); return; }
+  });
+
+  /* ── share ── */
+  function openShare(){
+    var url = APP_URL;
+    if(navigator.share){
+      navigator.share({title:"투아이 아기 발달 체크리스트", text:"발달·예방접종·성장기록을 한 장에 담은 무료 육아수첩이에요.", url:url})
+        .catch(function(){});
+      return;
+    }
+    var box=$("#shareSheet"), input=$("#shareUrl");
+    input.value=url; box.hidden=false;
+  }
+  document.addEventListener("click", function(e){
+    if(e.target.closest("#shareBtn")){ openShare(); return; }
+    if(e.target.closest("#shareCopy")){
+      var url=$("#shareUrl").value;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast("링크를 복사했어요"); }, function(){
+          $("#shareUrl").select(); toast("길게 눌러 복사해 주세요");
+        });
+      } else {
+        $("#shareUrl").select(); toast("길게 눌러 복사해 주세요");
+      }
+      return;
+    }
+    if(e.target.closest("#shareClose") || e.target.closest("#shareX")){ $("#shareSheet").hidden=true; return; }
+    if(e.target.id==="shareSheet"){ $("#shareSheet").hidden=true; }
+  });
+
+  /* ── birth ── */
+  function renderBirth(){
+    var input=$("#birthInput");
+    if(input){ input.max=todayISO(); if(birth) input.value=birth; }
+    var state=$("#birthState"), line=$("#childLine"), txt=$("#childText"), clear=$("#birthClear");
+    if(birth){
+      var a=ageAt(birth);
+      if(state){ state.textContent=fmtISO(birth)+"생"; state.classList.add("set"); }
+      if(line){ line.hidden=false; }
+      if(txt){ txt.innerHTML="지금 <b>"+ageShort(a)+"</b> · 생후 "+a.totalDays.toLocaleString()+"일"; }
+      if(clear) clear.hidden=false;
+    } else {
+      if(state){ state.textContent="생일을 넣으면 개월수에 맞춰 열려요"; state.classList.remove("set"); }
+      if(line) line.hidden=true;
+      if(input) input.value="";
+      if(clear) clear.hidden=true;
+    }
+    var gi=$("#gAgeHint");
+    if(gi) hintAge();
+  }
+  document.addEventListener("click", function(e){
+    if(e.target.closest("#birthSave")){
+      var v=$("#birthInput").value;
+      if(!v){ toast("출생일을 골라 주세요"); return; }
+      var d=parseISO(v);
+      if(!d || d>new Date()){ toast("오늘 이전 날짜로 넣어 주세요"); return; }
+      birth=v; LSset("birth", birth);
+      renderBirth();
+      if(mode==="dev") setStage(currentStageKey()); else renderGrowth();
+      renderVax();
+      var box=$("#birthBox"); if(box) box.open=false;
+      toast("생일을 저장했어요 · 지금 "+ageShort(ageAt(birth)));
+      return;
+    }
+    if(e.target.closest("#birthClear")){
+      birth=""; LSdel("birth"); renderBirth(); renderVax();
+      toast("생일을 지웠어요");
+      return;
+    }
+    if(e.target.closest("#nowBtn")){
+      if(!birth) return;
+      setMode("dev");
+      setStage(currentStageKey());
+      window.scrollTo({top:0,behavior:"smooth"});
+      toast("지금 단계로 왔어요");
+    }
+  });
+
+  /* ── growth ── */
+  var growth = LSget("growth", []);
+  if(!Array.isArray(growth)) growth=[];
+  var editingId=null;
+  var STATS=[["height","키","cm"],["weight","몸무게","kg"],["clothes","옷",""],["shoes","신발","mm"]];
+
+  function sortGrowth(list){
+    return list.slice().sort(function(a,b){
+      if(a.date===b.date) return (b.id||"")>(a.id||"") ? 1 : -1;
+      return a.date<b.date ? 1 : -1;
+    });
+  }
+  function recAge(rec){
+    if(!birth) return "";
+    var a=ageAt(birth, parseISO(rec.date));
+    return a ? ageShort(a) : "";
+  }
+  function num(v){ return (typeof v==="number" && isFinite(v)) ? v : null; }
+  function fmtNum(v, dec){
+    if(v==null) return "";
+    return dec ? v.toFixed(1) : String(Math.round(v));
+  }
+  function deltaText(now, prev, dec){
+    if(now==null || prev==null) return "";
+    var d=now-prev;
+    if(Math.abs(d)<0.001) return "변화 없음";
+    return (d>0?"+":"−")+Math.abs(d).toFixed(dec?1:0)+(dec?"":"");
+  }
+  function setErr(msg){
+    var el=$("#gErr");
+    if(!el) return;
+    el.textContent=msg||""; el.hidden=!msg;
+  }
+  function emptyForm(){
+    editingId=null;
+    $("#gDate").value=todayISO();
+    ["gHeight","gWeight","gClothes","gShoes","gInterest","gMemo"].forEach(function(id){ var el=$("#"+id); if(el) el.value=""; });
+    $("#gSaveBtn").textContent="기록 저장";
+    $("#gCancelBtn").hidden=true;
+    setErr("");
+    hintAge();
+  }
+  function hintAge(){
+    var el=$("#gAgeHint"); if(!el) return;
+    var d=parseISO($("#gDate").value || todayISO());
+    if(!d){ el.textContent=""; return; }
+    if(!birth){ el.textContent=fmtISO(iso(d))+" · 생일을 넣으면 개월수가 함께 보여요"; return; }
+    var a=ageAt(birth, d);
+    el.innerHTML=fmtISO(iso(d))+" · <b>"+ageShort(a)+"</b> (생후 "+a.totalDays.toLocaleString()+"일)";
+  }
+  function getForm(){
+    var date=$("#gDate").value || todayISO();
+    var h=$("#gHeight").value.trim(), w=$("#gWeight").value.trim(), s=$("#gShoes").value.trim();
+    var rec={
+      id: editingId || (Date.now().toString(36)+Math.random().toString(36).slice(2,6)),
+      date: date,
+      height: h===""?null:parseFloat(h),
+      weight: w===""?null:parseFloat(w),
+      clothes: $("#gClothes").value.trim(),
+      shoes: s===""?null:parseFloat(s),
+      interest: $("#gInterest").value.trim(),
+      memo: $("#gMemo").value.trim()
+    };
+    return rec;
+  }
+  function validate(rec){
+    if(!parseISO(rec.date)) return "기록 날짜를 골라 주세요.";
+    if(parseISO(rec.date) > new Date()) return "오늘 이후 날짜는 기록할 수 없어요.";
+    if(rec.height!=null && (!isFinite(rec.height) || rec.height<30 || rec.height>200)) return "키는 30~200cm 사이로 적어 주세요.";
+    if(rec.weight!=null && (!isFinite(rec.weight) || rec.weight<1 || rec.weight>60)) return "몸무게는 1~60kg 사이로 적어 주세요.";
+    if(rec.shoes!=null && (!isFinite(rec.shoes) || rec.shoes<80 || rec.shoes>250)) return "신발 사이즈는 80~250mm 사이로 적어 주세요.";
+    if(rec.height==null && rec.weight==null && !rec.clothes && rec.shoes==null && !rec.interest && !rec.memo){
+      return "키·몸무게·옷·신발·관심사 중 하나는 적어 주세요.";
+    }
+    return "";
+  }
+  function saveRecord(rec){
+    var idx=-1;
+    for(var i=0;i<growth.length;i++){ if(growth[i].id===rec.id){ idx=i; break; } }
+    if(idx>=0) growth[idx]=rec; else growth.push(rec);
+    LSset("growth", growth);
+    renderGrowth();
+    emptyForm();
+    toast(idx>=0 ? "기록을 고쳤어요" : "성장 기록을 남겼어요");
+  }
+  function badge(kind, rec, prev){
+    var meta={height:["키","cm",1],weight:["몸무게","kg",1],clothes:["옷","",0],shoes:["신발","mm",0]}[kind];
+    var val=rec[kind], pv=prev?prev[kind]:null;
+    var html='<div class="gbadge" data-k="'+kind+'"><span class="glabel">'+meta[0]+'</span><div class="gval"><b>';
+    if(kind==="clothes"){
+      html += (val ? val : "—") + '</b></div>';
+      if(pv && pv!==val) html += '<span class="gprev">지난번 '+pv+'</span>';
+    } else {
+      html += (val==null ? "—" : fmtNum(val, meta[2])) + '</b>' + (val==null ? "" : '<span class="gunit">'+meta[1]+'</span>') + '</div>';
+      if(val!=null && pv!=null){
+        var d=val-pv;
+        if(Math.abs(d)<0.001) html+='<span class="gprev">지난 기록과 같아요</span>';
+        else html+='<span class="gdelta'+(d<0?' down':'')+'">'+(d>0?"+":"−")+Math.abs(d).toFixed(meta[2]?1:0)+meta[1]+'</span>';
+      }
+    }
+    html+='</div>';
+    return html;
+  }
+  function renderChart(host, list, key, color, unit, dec){
+    var pts=list.filter(function(r){ return num(r[key])!=null; })
+                .slice().sort(function(a,b){ return a.date<b.date ? -1 : 1; });
+    if(pts.length<2){ host.hidden=true; host.innerHTML=""; return; }
+    host.hidden=false;
+    var W=Math.max(200, Math.round(host.clientWidth||300)), H=74, padX=9, padT=10, padB=12;
+    var xs=pts.map(function(p){ return parseISO(p.date).getTime(); });
+    var ys=pts.map(function(p){ return p[key]; });
+    var x0=Math.min.apply(null,xs), x1=Math.max.apply(null,xs);
+    var y0=Math.min.apply(null,ys), y1=Math.max.apply(null,ys);
+    if(x1===x0){ x0-=DAY; x1+=DAY; }
+    var spanY=(y1-y0) || Math.max(1, y1*0.08);
+    y0-=spanY*0.16; y1+=spanY*0.16;
+    function X(t){ return padX + (t-x0)/(x1-x0)*(W-padX*2); }
+    function Y(v){ return padT + (1-(v-y0)/(y1-y0))*(H-padT-padB); }
+    var d=pts.map(function(p,i){ return (i?"L":"M")+X(xs[i]).toFixed(1)+" "+Y(ys[i]).toFixed(1); }).join(" ");
+    var dots=pts.map(function(p,i){ return '<circle cx="'+X(xs[i]).toFixed(1)+'" cy="'+Y(ys[i]).toFixed(1)+'" r="2.6" fill="'+color+'"/>'; }).join("");
+    var grid=[0.3,0.7].map(function(f){
+      var y=(padT+f*(H-padT-padB)).toFixed(1);
+      return '<line x1="'+padX+'" y1="'+y+'" x2="'+(W-padX)+'" y2="'+y+'" stroke="'+color+'" stroke-opacity=".14" stroke-width="1"/>';
+    }).join("");
+    var values = ys.map(function(v){ return fmtNum(v, dec); });
+    var minV=Math.min.apply(null,ys), maxV=Math.max.apply(null,ys);
+    host.innerHTML =
+      '<div class="chart-head"><span>'+(key==="height"?"키":"몸무게")+' 추이</span><b class="'+(key==="height"?"":"clay")+'">'+fmtNum(ys[ys.length-1],dec)+unit+'</b></div>'+
+      '<svg viewBox="0 0 '+W+' '+H+'" width="100%" height="'+H+'" role="img" aria-label="'+(key==="height"?"키":"몸무게")+' 변화 그래프">'+grid+
+        '<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'+dots+'</svg>'+
+      '<p class="chart-foot"><span>'+fmtISO(pts[0].date)+'</span><span>'+fmtNum(minV,dec)+' → '+fmtNum(maxV,dec)+unit+'</span><span>'+fmtISO(pts[pts.length-1].date)+'</span></p>';
+  }
+  function renderGrowth(){
+    var list=sortGrowth(growth);
+    var has=list.length>0;
+    $("#gEmpty").hidden=has;
+    $("#gSummary").hidden=!has;
+    $("#gListHead").hidden=!has;
+    $("#gActions").hidden=!has;
+    if(!has){ $("#gList").innerHTML=""; }
+    if(has){
+      var latest=list[0], prev=list[1]||null;
+      var a=ageAt(birth, parseISO(latest.date));
+      $("#gSumDate").textContent=fmtISO(latest.date)+(a?(" · "+ageShort(a)):"");
+      $("#gBadges").innerHTML=STATS.map(function(s){ return badge(s[0], latest, prev); }).join("");
+      var hc=$("#gCharts");
+      hc.innerHTML='<div class="chart" id="chHeight" hidden></div><div class="chart" id="chWeight" hidden></div>';
+      var hEl=$("#chHeight"), wEl=$("#chWeight");
+      renderChart(hEl, list, "height", "#52798C", "cm", 1);
+      renderChart(wEl, list, "weight", "#B9825A", "kg", 1);
+      if(hEl.hidden && wEl.hidden) hc.innerHTML='<p class="srcnote" style="text-align:center;margin:2px 0 0">기록이 2개 이상 쌓이면 키·몸무게 변화가 그래프로 보여요.</p>';
+
+      $("#gCount").textContent=list.length+"건";
+      $("#gList").innerHTML=list.map(function(r){
+        var age=recAge(r);
+        var chips=[];
+        if(num(r.height)!=null) chips.push('<span class="gm">키 <b>'+fmtNum(r.height,1)+'</b>cm</span>');
+        if(num(r.weight)!=null) chips.push('<span class="gm">몸무게 <b>'+fmtNum(r.weight,1)+'</b>kg</span>');
+        if(r.clothes) chips.push('<span class="gm">옷 <b>'+esc(r.clothes)+'</b></span>');
+        if(num(r.shoes)!=null) chips.push('<span class="gm">신발 <b>'+fmtNum(r.shoes,0)+'</b>mm</span>');
+        return '<article class="gitem" data-gid="'+r.id+'">'+
+          '<div class="gi-top"><span class="gi-date">'+fmtISO(r.date)+'</span>'+
+            (age?'<span class="gi-age">'+age+'</span>':'')+
+            '<div class="gi-actions"><button class="icon-btn" type="button" data-gedit="'+r.id+'" aria-label="수정">✏️</button>'+
+            '<button class="icon-btn" type="button" data-gdel="'+r.id+'" aria-label="삭제">🗑️</button></div></div>'+
+          (chips.length?'<div class="gi-metrics">'+chips.join("")+'</div>':'')+
+          (r.interest?'<p class="gi-interest">🌱 요즘 '+esc(r.interest)+'</p>':'')+
+          (r.memo?'<p class="gi-memo">'+esc(r.memo)+'</p>':'')+
+        '</article>';
+      }).join("");
+    }
+  }
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c];
+    });
+  }
+  function buildGrowthSummary(){
+    var list=sortGrowth(growth), lines=[];
+    lines.push("📏 투아이 성장기록");
+    lines.push(todayLabel()+" 기준 · 기록 "+list.length+"건");
+    if(birth){ var a=ageAt(birth); lines.push("우리 아기 "+fmtISO(birth)+"생 · 지금 "+ageShort(a)); }
+    if(!list.length){ lines.push(""); lines.push("(아직 기록이 없어요)"); return lines.join("\n"); }
+    lines.push("");
+    list.forEach(function(r,i){
+      var age=recAge(r);
+      lines.push((i===0?"[최근] ":"")+fmtISO(r.date)+(age?" ("+age+")":""));
+      var parts=[];
+      if(num(r.height)!=null) parts.push("키 "+fmtNum(r.height,1)+"cm");
+      if(num(r.weight)!=null) parts.push("몸무게 "+fmtNum(r.weight,1)+"kg");
+      if(r.clothes) parts.push("옷 "+r.clothes);
+      if(num(r.shoes)!=null) parts.push("신발 "+fmtNum(r.shoes,0)+"mm");
+      if(parts.length) lines.push("  "+parts.join(" · "));
+      if(r.interest) lines.push("  🌱 요즘: "+r.interest);
+      if(r.memo) lines.push("  📝 "+r.memo);
+      if(i===0) lines.push("");
+    });
+    return lines.join("\n");
+  }
+
+  document.addEventListener("submit", function(e){
+    if(e.target.id!=="gForm") return;
+    e.preventDefault();
+    var rec=getForm(), err=validate(rec);
+    if(err){ setErr(err); return; }
+    setErr("");
+    saveRecord(rec);
+  });
+  document.addEventListener("click", function(e){
+    var ed=e.target.closest("[data-gedit]");
+    if(ed){
+      var id=ed.dataset.gedit, rec=null;
+      growth.forEach(function(r){ if(r.id===id) rec=r; });
+      if(!rec) return;
+      editingId=id;
+      $("#gDate").value=rec.date;
+      $("#gHeight").value=rec.height!=null?rec.height:"";
+      $("#gWeight").value=rec.weight!=null?rec.weight:"";
+      $("#gClothes").value=rec.clothes||"";
+      $("#gShoes").value=rec.shoes!=null?rec.shoes:"";
+      $("#gInterest").value=rec.interest||"";
+      $("#gMemo").value=rec.memo||"";
+      $("#gSaveBtn").textContent="수정 저장";
+      $("#gCancelBtn").hidden=false;
+      hintAge(); setErr("");
+      window.scrollTo({top:0,behavior:"smooth"});
+      setTimeout(function(){ $("#gHeight").focus(); },320);
+      return;
+    }
+    var del=e.target.closest("[data-gdel]");
+    if(del){
+      var did=del.dataset.gdel;
+      if(del.dataset.armed!=="1"){
+        del.dataset.armed="1";
+        del.classList.add("armed");
+        del.textContent="삭제?";
+        clearTimeout(del._t);
+        del._t=setTimeout(function(){
+          if(!del.isConnected) return;
+          del.dataset.armed=""; del.classList.remove("armed"); del.textContent="🗑️";
+        },3000);
+        return;
+      }
+      growth=growth.filter(function(r){ return r.id!==did; });
+      LSset("growth", growth);
+      if(editingId===did) emptyForm();
+      renderGrowth();
+      toast("기록을 지웠어요");
+      return;
+    }
+    if(e.target.closest("#gCancelBtn")){ emptyForm(); return; }
+    if(e.target.closest("#gEmptyBtn")){
+      $("#gHeight").focus();
+      window.scrollTo({top:0,behavior:"smooth"});
+      return;
+    }
+    if(e.target.closest("#gCopyBtn")){
+      openSheet("growth");
+      copyText($("#summary").textContent, "성장기록 요약을 복사했어요");
+      return;
+    }
+  });
+  document.addEventListener("change", function(e){
+    if(e.target.id==="gDate") hintAge();
+  });
+  var rzTimer=null;
+  window.addEventListener("resize", function(){
+    clearTimeout(rzTimer);
+    rzTimer=setTimeout(function(){ if(mode==="growth") renderGrowth(); },220);
+  });
+  window.addEventListener("orientationchange", function(){
+    setTimeout(function(){ if(mode==="growth") renderGrowth(); },350);
+  });
+
+  /* ── boot ── */
+  applyChecks();
+  renderBirth();
+  emptyForm();
+  setStage(current);
+  renderVax();
+  if(mode!=="dev"){
+    $$(".view").forEach(function(v){ v.hidden = v.dataset.view!==mode; });
+    $$(".mode-tab").forEach(function(b){
+      var on=b.dataset.mode===mode; b.classList.toggle("on",on); b.setAttribute("aria-selected", on?"true":"false");
+    });
+    var sb=$("#stagebar"); if(sb) sb.hidden=(mode!=="dev");
+  }
+  if(mode==="growth") renderGrowth();
+  if("serviceWorker" in navigator){
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register("./sw.js").catch(function(){});
+    });
+  }
+})();
+</script>
+</body>
+</html>
