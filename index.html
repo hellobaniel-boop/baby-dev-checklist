@@ -73,7 +73,9 @@
   .brandline .dot{width:3px;height:3px;border-radius:50%;background:var(--line2)}
   .covertop{display:flex; align-items:flex-start; gap:10px}
   .covertop .ctext{flex:1 1 auto; min-width:0}
-  h1{font-family:var(--fd); font-weight:600; font-size:clamp(19px,4.85vw,22px); line-height:1.28; margin:0; letter-spacing:-.02em}
+  h1{font-family:var(--fd); font-weight:600; font-size:21px; line-height:1.28; margin:0; letter-spacing:-.02em}
+  @media (max-width:379px){ h1{font-size:17px} }
+  @media (max-width:339px){ h1{font-size:15.5px; letter-spacing:-.03em} }
   .sub{margin:6px 0 0; font-size:11px; color:var(--ink3); line-height:1.5}
   .share-btn{
     flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; height:31px; padding:0 10px;
