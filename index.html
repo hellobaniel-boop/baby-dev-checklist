@@ -73,7 +73,7 @@
   .brandline .dot{width:3px;height:3px;border-radius:50%;background:var(--line2)}
   .covertop{display:flex; align-items:flex-start; gap:10px}
   .covertop .ctext{flex:1 1 auto; min-width:0}
-  h1{font-family:var(--fd); font-weight:600; font-size:22px; line-height:1.28; margin:0; letter-spacing:-.01em}
+  h1{font-family:var(--fd); font-weight:600; font-size:clamp(19px,4.85vw,22px); line-height:1.28; margin:0; letter-spacing:-.02em}
   .sub{margin:6px 0 0; font-size:11px; color:var(--ink3); line-height:1.5}
   .share-btn{
     flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; height:31px; padding:0 10px;
@@ -89,10 +89,11 @@
 
   /* birth box */
   .birth{margin-top:10px; border:1px solid var(--line); background:var(--soft); border-radius:14px; overflow:hidden}
-  .birth summary{list-style:none; display:flex; align-items:center; gap:7px; padding:10px 12px; cursor:pointer; font-size:12px; font-weight:800}
+  .birth summary{list-style:none; display:flex; align-items:center; gap:7px; padding:10px 12px; cursor:pointer; font-size:12px; font-weight:800; min-width:0}
   .birth summary::-webkit-details-marker{display:none}
-  .birth summary .bemoji{font-size:13px}
-  .birth summary .bstate{margin-left:auto; font-size:10.5px; font-weight:700; color:var(--ink3); max-width:56%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .birth summary .bemoji{font-size:13px; flex:0 0 auto}
+  .birth summary .btitle{flex:0 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .birth summary .bstate{margin-left:auto; flex:0 1 auto; font-size:10.5px; font-weight:700; color:var(--ink3); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .birth summary .bstate.set{color:var(--sage)}
   .birth[open] summary{border-bottom:1px solid var(--line)}
   .bbody{padding:11px 12px 12px; background:var(--paper)}
@@ -398,7 +399,7 @@
       <summary>
         <span class="bemoji" aria-hidden="true">🎂</span>
         <span class="btitle">우리 아기 생일 넣기</span>
-        <span class="bstate" id="birthState">생일을 넣으면 개월수에 맞춰 열려요</span>
+        <span class="bstate" id="birthState">개월수 자동 계산</span>
       </summary>
       <div class="bbody">
         <p class="bguide">생일을 넣으면 지금 개월수를 계산해서 맞는 발달 단계로 바로 이동하고, 접종 시기와 성장기록 개월 수도 함께 표시해요.</p>
@@ -2164,7 +2165,7 @@
       if(txt){ txt.innerHTML="지금 <b>"+ageShort(a)+"</b> · 생후 "+a.totalDays.toLocaleString()+"일"; }
       if(clear) clear.hidden=false;
     } else {
-      if(state){ state.textContent="생일을 넣으면 개월수에 맞춰 열려요"; state.classList.remove("set"); }
+      if(state){ state.textContent="개월수 자동 계산"; state.classList.remove("set"); }
       if(line) line.hidden=true;
       if(input) input.value="";
       if(clear) clear.hidden=true;

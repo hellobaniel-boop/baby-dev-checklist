@@ -78,7 +78,7 @@ def main():
         ok("마일스톤 159개", page.locator(".ms").count() == 159, page.locator(".ms").count())
         ok("예방접종 37행", page.locator(".vitem").count() == 37, page.locator(".vitem").count())
         ok("접종 총계 0/34", "0/34" in page.locator("#vaxDone").inner_text(), page.locator("#vaxDone").inner_text())
-        ok("생일 안내", page.locator("#birthState").inner_text().startswith("생일을 넣으면"))
+        ok("생일 안내", "자동" in page.locator("#birthState").inner_text(), page.locator("#birthState").inner_text())
         ok("개인정보 안내", "내 폰 브라우저에만 저장" in page.locator(".privacy").inner_text())
         ok("브랜드 상단", "@twoai_mom" in page.locator(".brandline").inner_text())
         ok("브랜드 링크", page.locator(".brandline a").get_attribute("href") == "https://link.inpock.co.kr/twoai")
