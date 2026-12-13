@@ -2,3 +2,4 @@ screenshots/
 test/fonts/
 __pycache__/
 *.pyc
+screenshots-live/
